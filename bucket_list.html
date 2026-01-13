@@ -1,219 +1,382 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Future Bucket List | Birthday Tribute</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#d2c5b2",
-                        "terracotta": "#CC9988",
-                        "background-light": "#FAF9F6",
-                        "background-dark": "#1c1a17",
-                    },
-                    fontFamily: {
-                        "display": ["Plus Jakarta Sans", "sans-serif"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.5rem",
-                        "lg": "1rem",
-                        "xl": "1.5rem",
-                        "full": "9999px"
-                    },
-                },
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Future Bucket List | Birthday Tribute</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet" />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#d2c5b2",
+              terracotta: "#CC9988",
+              "background-light": "#FAF9F6",
+              "background-dark": "#1c1a17",
             },
-        }
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "1rem",
+              xl: "1.5rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
     </script>
-<style>body {
-    font-family: "Plus Jakarta Sans", sans-serif
-    }
-.glass-card {
-    background: rgba(255, 255, 255, 0.4);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.3)
-    }
-.dark .glass-card {
-    background: rgba(28, 26, 23, 0.6);
-    border: 1px solid rgba(255, 255, 255, 0.1)
-    }
-/* Custom checkbox style to match the request */
-.custom-checkbox:checked + p {
-    text-decoration: line-through;
-    color: #7b766f;
-    opacity: 0.6
-    }
-.custom-checkbox {
-    appearance: none;
-    width: 24px;
-    height: 24px;
-    border: 2px solid #C98;
-    border-radius: 50%;
-    cursor: pointer;
-    position: relative;
-    transition: all 0.3s ease
-    }
-.custom-checkbox:checked {
-    background-color: #C98
-    }
-.custom-checkbox:checked::after {
-    content: "favorite";
-    font-family: "Material Symbols Outlined";
-    font-size: 14px;
-    color: white;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 20
-    }
-.grain-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    z-index: 50;
-    opacity: 0.03;
-    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuC7MAWvX9GuA5z2gnbPOiERw1k9sfbaDUcMF8Y5_Zn3yc2ftvfsdSrF-jECM6gxLoQFA9NKkw9mcozN5H0j9mYlVwxGOo_3ugWTj59V1OIzmofh9MJEZSLoOPuPHgagOzyZdjjcLMgGZx6k3SI7j1hwhPuuhHH8xsbNNzcY37UDU_Ueth5vYWrsiajqe-R8nvwOzgD9QBbjbn-mroeWNlH8k5AJZLjIxus6pzBLPyzestiqqdK2KExzIWOHCpq-r33P80mnvEm2xdM)
-    }</style>
-</head>
-<body class="bg-background-light dark:bg-background-dark min-h-screen text-[#151513] dark:text-white selection:bg-terracotta/30">
-<div class="grain-overlay"></div>
-<!-- Navigation Header -->
-<div class="px-4 md:px-40 flex justify-center py-5">
-<header class="flex w-full max-w-[960px] items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-4 py-3">
-<div class="flex items-center gap-3">
-<div class="size-6 text-terracotta">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">auto_awesome</span>
-</div>
-<h2 class="text-[#151513] dark:text-white text-lg font-bold tracking-tight">Our Story</h2>
-</div>
-<nav class="hidden md:flex flex-1 justify-end gap-8">
-<div class="flex items-center gap-9">
-<a class="text-[#151513] dark:text-white text-sm font-medium hover:text-terracotta transition-colors" href="#">Home</a>
-<a class="text-[#151513] dark:text-white text-sm font-medium hover:text-terracotta transition-colors" href="#">Gallery</a>
-<a class="text-terracotta text-sm font-bold border-b-2 border-terracotta" href="#">Bucket List</a>
-<a class="text-[#151513] dark:text-white text-sm font-medium hover:text-terracotta transition-colors" href="#">Wishes</a>
-</div>
-<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/30" data-alt="A portrait of a happy couple smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-9aDNcga47qUZEq-ZIjnZxs5Ig1TDS4paPQTtzcpqvAV5ktEhRVjOSx0AIE-8hBrE7_zSbOy-KMeqjEw_i5pw1QJGVsjo_sHA12UjK2BZGGYkjKVh2Awsh6GpNxFR6jsQVDD_5C69wjMRFoE33ZB-vO8XwaxmBvhCSxssuiCOx5juUyY9k4ndWi_D3mZeLBxD6OOO-BAI0x8qN3NxO9IugPjCLy7tCsQSqbMTVtAGPh4113a8fCcFm5bkNTBxJeuSu7GcXHOhuoY");'></div>
-</nav>
-<div class="md:hidden">
-<span class="material-symbols-outlined">menu</span>
-</div>
-</header>
-</div>
-<main class="flex flex-col items-center justify-start px-4 pb-32">
-<!-- Hero Section -->
-<div class="max-w-[800px] w-full mt-12 text-center">
-<h1 class="text-terracotta text-4xl md:text-5xl font-extrabold tracking-tight mb-4">Our Adventures to Come</h1>
-<p class="text-[#7b766f] dark:text-primary/70 text-lg font-normal mb-12">A lifetime of memories, just waiting to be made.</p>
-</div>
-<!-- Glassmorphism List Container -->
-<div class="max-w-[700px] w-full glass-card rounded-xl shadow-2xl p-8 md:p-12 mb-10">
-<div class="flex justify-between items-center mb-10 border-b border-primary/20 pb-4">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-terracotta">calendar_today</span>
-<span class="text-sm font-semibold uppercase tracking-widest text-[#7b766f]">Timeline: Forever</span>
-</div>
-<div class="bg-terracotta/10 px-4 py-1 rounded-full">
-<span class="text-terracotta text-sm font-bold">12 dreams and counting</span>
-</div>
-</div>
-<!-- Checklist Items -->
-<div class="flex flex-col gap-6">
-<label class="flex items-center gap-5 group cursor-pointer">
-<input class="custom-checkbox" type="checkbox"/>
-<p class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">Watch the sunrise in Santorini</p>
-</label>
-<label class="flex items-center gap-5 group cursor-pointer">
-<input class="custom-checkbox" type="checkbox"/>
-<p class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">Build a library in our first home</p>
-</label>
-<label class="flex items-center gap-5 group cursor-pointer">
-<input checked="" class="custom-checkbox" type="checkbox"/>
-<p class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">Adopt a golden retriever named Mochi</p>
-</label>
-<label class="flex items-center gap-5 group cursor-pointer">
-<input class="custom-checkbox" type="checkbox"/>
-<p class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">Learn to cook a 5-course meal together</p>
-</label>
-<label class="flex items-center gap-5 group cursor-pointer">
-<input class="custom-checkbox" type="checkbox"/>
-<p class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">Take a road trip across the Pacific Coast Highway</p>
-</label>
-<label class="flex items-center gap-5 group cursor-pointer">
-<input class="custom-checkbox" type="checkbox"/>
-<p class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">Stargaze in the Atacama Desert</p>
-</label>
-</div>
-<!-- Add a Wish Input -->
-<div class="mt-12 pt-8 border-t border-dashed border-primary/40">
-<div class="flex items-center gap-3 w-full">
-<span class="material-symbols-outlined text-primary">add_circle</span>
-<input class="w-full bg-transparent border-none border-b border-primary/20 focus:ring-0 focus:border-terracotta text-lg placeholder:text-primary/50 text-[#151513] dark:text-white py-2 transition-all" placeholder="Add a new shared dream..." type="text"/>
-</div>
-</div>
-</div>
-<!-- Progress Card -->
-<div class="max-w-[700px] w-full grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-6 bg-white dark:bg-background-dark/50 rounded-xl shadow-sm border border-primary/10 flex items-center gap-4">
-<div class="bg-primary/20 p-3 rounded-lg text-terracotta">
-<span class="material-symbols-outlined">map</span>
-</div>
-<div>
-<h4 class="font-bold text-[#151513] dark:text-white">Next Destination</h4>
-<p class="text-sm text-[#7b766f]">Planning for Summer 2025</p>
-</div>
-</div>
-<div class="p-6 bg-white dark:bg-background-dark/50 rounded-xl shadow-sm border border-primary/10 flex items-center gap-4">
-<div class="bg-primary/20 p-3 rounded-lg text-terracotta">
-<span class="material-symbols-outlined">volunteer_activism</span>
-</div>
-<div>
-<h4 class="font-bold text-[#151513] dark:text-white">Completed</h4>
-<p class="text-sm text-[#7b766f]">8 adventures checked off</p>
-</div>
-</div>
-</div>
-</main>
-<!-- Floating Navigation Dock -->
-<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-40">
-<div class="flex items-center gap-2 bg-[#151513]/90 dark:bg-primary/10 backdrop-blur-md px-6 py-3 rounded-full shadow-2xl border border-white/10">
-<button class="p-2 text-white/70 hover:text-white transition-colors">
-<span class="material-symbols-outlined">arrow_back</span>
-</button>
-<div class="h-6 w-[1px] bg-white/20 mx-2"></div>
-<button class="flex items-center gap-2 px-4 py-1 text-white bg-terracotta rounded-full font-medium text-sm">
-<span class="material-symbols-outlined text-sm">home</span>
-                Home
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.4);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+      .dark .glass-card {
+        background: rgba(28, 26, 23, 0.6);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      /* Custom checkbox style to match the request */
+      .custom-checkbox:checked + p {
+        text-decoration: line-through;
+        color: #7b766f;
+        opacity: 0.6;
+      }
+      .custom-checkbox {
+        appearance: none;
+        width: 24px;
+        height: 24px;
+        border: 2px solid #c98;
+        border-radius: 50%;
+        cursor: pointer;
+        position: relative;
+        transition: all 0.3s ease;
+      }
+      .custom-checkbox:checked {
+        background-color: #c98;
+      }
+      .custom-checkbox:checked::after {
+        content: "favorite";
+        font-family: "Material Symbols Outlined";
+        font-size: 14px;
+        color: white;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 20;
+      }
+      .grain-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 50;
+        opacity: 0.03;
+        background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuC7MAWvX9GuA5z2gnbPOiERw1k9sfbaDUcMF8Y5_Zn3yc2ftvfsdSrF-jECM6gxLoQFA9NKkw9mcozN5H0j9mYlVwxGOo_3ugWTj59V1OIzmofh9MJEZSLoOPuPHgagOzyZdjjcLMgGZx6k3SI7j1hwhPuuhHH8xsbNNzcY37UDU_Ueth5vYWrsiajqe-R8nvwOzgD9QBbjbn-mroeWNlH8k5AJZLjIxus6pzBLPyzestiqqdK2KExzIWOHCpq-r33P80mnvEm2xdM);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark min-h-screen text-[#151513] dark:text-white selection:bg-terracotta/30">
+    <div class="grain-overlay"></div>
+    <!-- Floating Navigation -->
+    <main class="flex flex-col items-center justify-start px-4 pb-32">
+      <!-- Hero Section -->
+      <div class="max-w-[800px] w-full mt-12 text-center">
+        <h1
+          class="text-terracotta text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
+          Our Adventures to Come
+        </h1>
+        <p
+          class="text-[#7b766f] dark:text-primary/70 text-lg font-normal mb-12">
+          A lifetime of memories, just waiting to be made.
+        </p>
+      </div>
+      <!-- Glassmorphism List Container -->
+      <div
+        class="max-w-[700px] w-full glass-card rounded-xl shadow-2xl p-8 md:p-12 mb-10">
+        <div
+          class="flex justify-between items-center mb-10 border-b border-primary/20 pb-4">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-terracotta"
+              >calendar_today</span
+            >
+            <span
+              class="text-sm font-semibold uppercase tracking-widest text-[#7b766f]"
+              >Timeline: Forever</span
+            >
+          </div>
+          <div class="bg-terracotta/10 px-4 py-1 rounded-full">
+            <span class="text-terracotta text-sm font-bold"
+              >ribuannn mimpii tapi lebih suka bobo</span
+            >
+          </div>
+        </div>
+        <!-- Checklist Items -->
+        <div class="flex flex-col gap-6">
+          <label class="flex items-center gap-5 group cursor-pointer">
+            <input
+              class="custom-checkbox"
+              type="checkbox"
+              onchange="updateCompletedCount()" />
+            <p
+              class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">
+              Belii Alphard buat kita berdua
+            </p>
+          </label>
+          <label class="flex items-center gap-5 group cursor-pointer">
+            <input
+              class="custom-checkbox"
+              type="checkbox"
+              onchange="updateCompletedCount()" />
+            <p
+              class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">
+              Serumahh ayooo
+            </p>
+          </label>
+          <label class="flex items-center gap-5 group cursor-pointer">
+            <input
+              checked=""
+              class="custom-checkbox"
+              type="checkbox"
+              onchange="updateCompletedCount()" />
+            <p
+              class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">
+              Ke swiss plsss
+            </p>
+          </label>
+          <label class="flex items-center gap-5 group cursor-pointer">
+            <input
+              class="custom-checkbox"
+              type="checkbox"
+              onchange="updateCompletedCount()" />
+            <p
+              class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">
+              Mam dimsumm sepuasnya
+            </p>
+          </label>
+          <label class="flex items-center gap-5 group cursor-pointer">
+            <input
+              class="custom-checkbox"
+              type="checkbox"
+              onchange="updateCompletedCount()" />
+            <p
+              class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">
+              Lihattt Aurora Borealis bareng
+            </p>
+          </label>
+          <label class="flex items-center gap-5 group cursor-pointer">
+            <input
+              class="custom-checkbox"
+              type="checkbox"
+              onchange="updateCompletedCount()" />
+            <p
+              class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">
+              S2 keluar negeri barenggg
+            </p>
+          </label>
+        </div>
+        <!-- Add a Wish Input -->
+        <div class="mt-12 pt-8 border-t border-dashed border-primary/40">
+          <div class="flex items-center gap-3 w-full">
+            <span class="material-symbols-outlined text-primary"
+              >add_circle</span
+            >
+            <input
+              class="w-full bg-transparent border-none border-b border-primary/20 focus:ring-0 focus:border-terracotta text-lg placeholder:text-primary/50 text-[#151513] dark:text-white py-2 transition-all"
+              placeholder="Add a new shared dream..."
+              type="text" />
+          </div>
+        </div>
+      </div>
+      <!-- Progress Card -->
+      <div class="max-w-[700px] w-full grid grid-cols-1 md:grid-cols-2 gap-4">
+        <button
+          onclick="showNextDestination()"
+          class="p-6 bg-white dark:bg-background-dark/50 rounded-xl shadow-sm border border-primary/10 flex items-center gap-4 hover:bg-primary/5 transition-all cursor-pointer">
+          <div class="bg-primary/20 p-3 rounded-lg text-terracotta">
+            <span class="material-symbols-outlined">map</span>
+          </div>
+          <div>
+            <h4 class="font-bold text-[#151513] dark:text-white">
+              Next Destination
+            </h4>
+            <p class="text-sm text-[#7b766f]">
+              Click to see upcoming adventures
+            </p>
+          </div>
+        </button>
+        <div
+          class="p-6 bg-white dark:bg-background-dark/50 rounded-xl shadow-sm border border-primary/10 flex items-center gap-4">
+          <div class="bg-primary/20 p-3 rounded-lg text-terracotta">
+            <span class="material-symbols-outlined">volunteer_activism</span>
+          </div>
+          <div>
+            <h4 class="font-bold text-[#151513] dark:text-white">Completed</h4>
+            <p class="text-sm text-[#7b766f]">8 adventures checked off</p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50">
+        <div
+          class="glass px-6 py-3 rounded-full flex items-center gap-4 shadow-xl">
+          <a
+            href="landing_page.html"
+            class="p-3 text-accent bg-accent/10 rounded-full transition-all">
+            <span class="material-symbols-outlined">home</span>
+          </a>
+          <a
+            href="our_story.html"
+            class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+            <span class="material-symbols-outlined">auto_stories</span>
+          </a>
+          <a
+            href="landing_quiz.html"
+            class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+            <span class="material-symbols-outlined">psychology</span>
+          </a>
+          <a
+            href="polaroid.html"
+            class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+            <span class="material-symbols-outlined">photo_library</span>
+          </a>
+          <a
+            href="bucket_list.html"
+            class="p-3 text-accent bg-accent/10 rounded-full transition-all">
+            <span class="material-symbols-outlined">list_alt</span>
+          </a>
+          <a
+            href="letter.html"
+            class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+            <span class="material-symbols-outlined">mail</span>
+          </a>
+          <a
+            href="open_when.html"
+            class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+            <span class="material-symbols-outlined">inventory_2</span>
+          </a>
+          <a
+            href="lovu.html"
+            class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+            <span class="material-symbols-outlined">favorite</span>
+          </a>
+        </div>
+      </div>
+      <div
+        class="fixed top-1/4 -left-20 size-96 bg-accent/10 rounded-full blur-[120px] pointer-events-none"></div>
+      <div
+        class="fixed bottom-1/4 -right-20 size-96 bg-primary/20 rounded-full blur-[120px] pointer-events-none"></div>
+    </div>
+
+    <!-- Decorative Elements -->
+    <div
+      class="fixed top-20 right-10 opacity-20 pointer-events-none select-none">
+      <span class="material-symbols-outlined text-[120px] text-terracotta"
+        >cloud</span
+      >
+    </div>
+    <div
+      class="fixed bottom-40 left-10 opacity-20 pointer-events-none select-none">
+      <span class="material-symbols-outlined text-[80px] text-terracotta"
+        >auto_stories</span
+      >
+    </div>
+    <script>
+      function showNextDestination() {
+        const destinations = [
+          "Visit Santorini, Greece - Summer 2025",
+          "Northern Lights in Iceland - Winter 2025",
+          "Safari in Kenya - Spring 2026",
+          "Tokyo Cherry Blossoms - April 2026",
+        ];
+
+        const currentIndex = Math.floor(Math.random() * destinations.length);
+        const destination = destinations[currentIndex];
+
+        // Create modal or alert for now
+        const modal = document.createElement("div");
+        modal.className =
+          "fixed inset-0 bg-black/50 flex items-center justify-center z-50";
+        modal.innerHTML = `
+          <div class="bg-white dark:bg-background-dark p-8 rounded-2xl max-w-md mx-4">
+            <h3 class="text-xl font-bold mb-4 text-[#151513] dark:text-white">Next Adventure</h3>
+            <p class="text-[#7b766f] dark:text-gray-300 mb-6">${destination}</p>
+            <button onclick="this.parentElement.parentElement.remove()" class="w-full bg-terracotta text-white py-3 rounded-xl font-bold hover:bg-terracotta/90 transition-all">
+              Plan This Trip
             </button>
-<button class="p-2 text-white/70 hover:text-white transition-colors">
-<span class="material-symbols-outlined">collections</span>
-</button>
-<button class="p-2 text-white/70 hover:text-white transition-colors">
-<span class="material-symbols-outlined">favorite</span>
-</button>
-<div class="h-6 w-[1px] bg-white/20 mx-2"></div>
-<button class="p-2 text-white/70 hover:text-white transition-colors">
-<span class="material-symbols-outlined">arrow_forward</span>
-</button>
-</div>
-</div>
-<!-- Decorative Elements -->
-<div class="fixed top-20 right-10 opacity-20 pointer-events-none select-none">
-<span class="material-symbols-outlined text-[120px] text-terracotta">cloud</span>
-</div>
-<div class="fixed bottom-40 left-10 opacity-20 pointer-events-none select-none">
-<span class="material-symbols-outlined text-[80px] text-terracotta">auto_stories</span>
-</div>
-</body></html>
+          </div>
+        `;
+        document.body.appendChild(modal);
+      }
+
+      function addWishlist() {
+        const input = document.querySelector(
+          'input[placeholder="Add a new shared dream..."]'
+        );
+        const value = input.value.trim();
+        if (value) {
+          // Create new checklist item
+          const checklist = document.querySelector(".flex.flex-col.gap-6");
+          const newItem = document.createElement("label");
+          newItem.className = "flex items-center gap-5 group cursor-pointer";
+          newItem.innerHTML = `
+            <input class="custom-checkbox" type="checkbox" onchange="updateCompletedCount()">
+            <p class="text-[#151513] dark:text-white text-lg font-medium leading-normal transition-all duration-300">${value}</p>
+          `;
+          checklist.appendChild(newItem);
+          input.value = "";
+          updateCompletedCount(); // Update count after adding
+        }
+      }
+
+      function updateCompletedCount() {
+        const checkboxes = document.querySelectorAll(
+          '.flex.flex-col.gap-6 input[type="checkbox"]'
+        );
+        const completedCount = Array.from(checkboxes).filter(
+          (cb) => cb.checked
+        ).length;
+        const completedElement = document.querySelector(
+          ".p-6.bg-white.dark\\:bg-background-dark\\/50.rounded-xl.shadow-sm.border.border-primary\\/10.flex.items-center.gap-4 .text-sm.text-\\[\\#7b766f\\]"
+        );
+        if (completedElement) {
+          completedElement.textContent =
+            completedCount + " adventures checked off";
+        }
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        updateCompletedCount();
+      });
+
+      document
+        .querySelector('input[placeholder="Add a new shared dream..."]')
+        .addEventListener("keypress", function (e) {
+          if (e.key === "Enter") {
+            addWishlist();
+          }
+        });
+    </script>
+  </body>
+</html>

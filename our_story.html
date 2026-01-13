@@ -1,187 +1,282 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Our Story Timeline</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#d2c5b2",
-                        "accent-rose": "#CC9988",
-                        "background-light": "#f8f8f7",
-                        "background-dark": "#1c1a17",
-                    },
-                    fontFamily: {
-                        "display": ["Plus Jakarta Sans", "sans-serif"]
-                    },
-                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
-                },
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Our Story Timeline</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&amp;display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet" />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#d2c5b2",
+              "accent-rose": "#CC9988",
+              "background-light": "#f8f8f7",
+              "background-dark": "#1c1a17",
             },
-        }
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "1rem",
+              xl: "1.5rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
     </script>
-<style>
-        .glass-card {
-            background: rgba(255, 255, 255, 0.4);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-        .dark .glass-card {
-            background: rgba(28, 26, 23, 0.6);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        .timeline-line {
-            background: linear-gradient(180deg, transparent 0%, #d2c5b2 15%, #d2c5b2 85%, transparent 100%);
-        }
+    <style>
+      .glass-card {
+        background: rgba(255, 255, 255, 0.4);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+      .dark .glass-card {
+        background: rgba(28, 26, 23, 0.6);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .timeline-line {
+        background: linear-gradient(
+          180deg,
+          transparent 0%,
+          #d2c5b2 15%,
+          #d2c5b2 85%,
+          transparent 100%
+        );
+      }
     </style>
-</head>
-<body class="bg-background-light dark:bg-background-dark font-display text-[#151513] dark:text-white transition-colors duration-300">
-<!-- Top Navigation Bar -->
-<header class="fixed top-0 w-full z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-[#e2e1df] dark:border-[#333]">
-<div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between">
-<div class="flex items-center gap-3">
-<div class="size-8 bg-primary rounded-full flex items-center justify-center text-white">
-<span class="material-symbols-outlined text-sm">favorite</span>
-</div>
-<h2 class="text-lg font-bold tracking-tight">Our Story</h2>
-</div>
-<nav class="hidden md:flex items-center gap-8">
-<a class="text-sm font-medium hover:text-accent-rose transition-colors" href="#">Timeline</a>
-<a class="text-sm font-medium hover:text-accent-rose transition-colors" href="#">Gallery</a>
-<a class="text-sm font-medium hover:text-accent-rose transition-colors" href="#">Wishes</a>
-</nav>
-<div class="size-10 rounded-full bg-cover bg-center border-2 border-primary" data-alt="profile picture of a happy couple" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBuRvfmPvZ4ApgdJ7NDyO2AcvOBRYQZ5nLYZP3PV_aPG2m77Wku27O0slZNecKNv9ud55Jev9a12vj6lr7fLCsN_AkLDGyVtSwya50wf47d9l3sIenBHwvIBFChGtpuzlwZPvVYAtDCAoo8dMCv_kEy4euoid9f_5AQchmSjm74B3CneCH0KTAdKV7YSiBeJunGVcnsIkFm2ieiu4h7r05qoo0FQp8Dx8gkiQxuX8NS75fYQnJql1cNOYIlNc9j2u-0tmhv3r3tJIw");'></div>
-</div>
-</header>
-<main class="pt-16 pb-32 overflow-x-hidden">
-<!-- Hero Section -->
-<section class="max-w-[1100px] mx-auto px-6 pt-20 pb-12">
-<div class="relative overflow-hidden rounded-xl h-[500px] flex flex-col items-center justify-center text-center p-8 bg-cover bg-center" data-alt="romantic soft sunset beach background" style='background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLC0aKvnuLJimZzPpduz-3CosVX8uikaaYUqThFhCpx6jtHSRKXEBsxdE0df0uhuRveU9Azh_StSltBAp1d6q4BTyLUawv5mRjqUyGdeAdCDDRUYix9y4uWQKzs3qWI06o2hNucAlaJowR6e8PywmezsV_mqgs6IxflV9GoBOx1FwC0TpK51Yy2eLFjCS-CFamarrE4WjZ5W8lPv2Yup0OiqEY8V-0jSGoYm1vNrw4xfwfg_wsoGZZ4NwXQsbPUso_J68bn5kdRnU");'>
-<div class="z-10 max-w-2xl">
-<h1 class="text-white text-5xl md:text-7xl font-extrabold mb-6 tracking-tighter">Where It All Began...</h1>
-<p class="text-white/90 text-lg md:text-xl font-light mb-10 leading-relaxed">
-                        A cinematic walk through our favorite moments, shared laughs, and the beautiful milestones of our life together.
-                    </p>
-<button class="bg-accent-rose hover:bg-[#b88676] text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg transition-all hover:scale-105 active:scale-95 flex items-center gap-2 mx-auto">
-                        Scroll to Start
-                        <span class="material-symbols-outlined">expand_more</span>
-</button>
-</div>
-</div>
-</section>
-<!-- Vertical Timeline Section -->
-<section class="relative max-w-[1200px] mx-auto px-6 py-20">
-<!-- Central Vertical Line -->
-<div class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[2px] timeline-line opacity-30"></div>
-<div class="space-y-24">
-<!-- Milestone 1: Left Card -->
-<div class="relative flex flex-col md:flex-row items-center justify-center gap-8 group">
-<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-accent-rose border-4 border-background-light dark:border-background-dark z-10"></div>
-<div class="w-full md:w-1/2 flex justify-end pr-0 md:pr-12">
-<div class="glass-card p-6 rounded-xl max-w-md shadow-xl transition-all duration-500 group-hover:scale-[1.02]">
-<div class="w-full h-64 rounded-lg bg-cover bg-center mb-4" data-alt="two people meeting at a cozy bookstore cafe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDqlmPE0MrQFRTLiDmY7Kcgg0VJpy_ko7znN1aRQ32h_x456mXv3am9wTrk7a0R5fBbFg44Oa2OH6JQXO0AVPQJw__Fq9wt-mlpLz6jY1hhQfqVF1mKb0FlGse21GWj6Nc60HqsIKBvjf6wBFJwDzyKRXui6PW4uVUukMAz5EUdtyN0T7Y4MMeUdRxMUq0xJXHVLCkXpSYuXGjjCXtxsisQ7nzvpTKD7oGvS6_OgMaPESXS7zgU3dVDRzAMwwA9rReQvJleJWfa4Jw");'></div>
-<span class="text-accent-rose text-sm font-bold tracking-widest uppercase">September 2021</span>
-<h3 class="text-2xl font-bold mt-2 mb-3">The First Meeting</h3>
-<p class="text-[#7b766f] dark:text-gray-400 font-light leading-relaxed">
-                                I remember the exact smell of roasted coffee and old books. Your laugh was the only thing I could hear in the crowded cafe. The spark was instant.
-                            </p>
-</div>
-</div>
-<div class="hidden md:block w-1/2"></div>
-</div>
-<!-- Milestone 2: Right Card -->
-<div class="relative flex flex-col md:flex-row items-center justify-center gap-8 group">
-<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-accent-rose border-4 border-background-light dark:border-background-dark z-10"></div>
-<div class="hidden md:block w-1/2"></div>
-<div class="w-full md:w-1/2 flex justify-start pl-0 md:pl-12">
-<div class="glass-card p-6 rounded-xl max-w-md shadow-xl transition-all duration-500 group-hover:scale-[1.02]">
-<div class="w-full h-64 rounded-lg bg-cover bg-center mb-4" data-alt="romantic candlelit dinner on a balcony" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDd4tKFb2wF5-hFBzUngjgKNxyG5fso7Y_XTZuTddt97fyBElbRBn_34wH6yQFBX0s6gmCDeqHcCs3O2_votV4vDSEOZWeoEMhDUzurtlxwiDonaJX5iRugqgjSKomPL2865ygvVxM74UXbeQtz3Z8cWEqdZvmGLGrqMtCj5AexMKwR911MZTnKQPug2IAgeBzAw4py8lxPDNsulg03PSMuksMql-c0g9i6LPGLyCYb0gURItZPcJA5J_tENYjWJ_gH1KZFTQ2QKjY");'></div>
-<span class="text-accent-rose text-sm font-bold tracking-widest uppercase">October 2021</span>
-<h3 class="text-2xl font-bold mt-2 mb-3">Our First Date</h3>
-<p class="text-[#7b766f] dark:text-gray-400 font-light leading-relaxed">
-                                Underneath the city lights, we talked until the stars faded. It felt like we had known each other in a thousand lifetimes before this one.
-                            </p>
-</div>
-</div>
-</div>
-<!-- Milestone 3: Left Card -->
-<div class="relative flex flex-col md:flex-row items-center justify-center gap-8 group">
-<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-accent-rose border-4 border-background-light dark:border-background-dark z-10"></div>
-<div class="w-full md:w-1/2 flex justify-end pr-0 md:pr-12">
-<div class="glass-card p-6 rounded-xl max-w-md shadow-xl transition-all duration-500 group-hover:scale-[1.02]">
-<div class="w-full h-64 rounded-lg bg-cover bg-center mb-4" data-alt="couple hiking mountain trails at sunrise" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASXhwrqBtyEthqse7tHyyWDjfbASXcGMwmR8Pn-HzAk6LH0yQPd8ZWqur0cVTlBG-LtXF7gdCD-KsLRbYSE6iJd6lGhvYaAk5wcBFHEAaEdqE5jk7xY0717Qpkhh1W7W1Esf-3d5RG4cR-iHNLRvzoTYs_jiCFA3EYsodoR3Wkt1CBU4NqBg5BwQoG5yXcddTBDtNOO6_cCfVUMix67pIrA5vJshVdc3WlopLYos018FEnExYDCDvNO76pITCf-KzwdIqytYMm2zY");'></div>
-<span class="text-accent-rose text-sm font-bold tracking-widest uppercase">Summer 2022</span>
-<h3 class="text-2xl font-bold mt-2 mb-3">First Big Adventure</h3>
-<p class="text-[#7b766f] dark:text-gray-400 font-light leading-relaxed">
-                                Getting lost in the mountains of the coast. Every mile was better with you by my side. You're my favorite travel partner forever.
-                            </p>
-</div>
-</div>
-<div class="hidden md:block w-1/2"></div>
-</div>
-<!-- Milestone 4: Right Card -->
-<div class="relative flex flex-col md:flex-row items-center justify-center gap-8 group">
-<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-accent-rose border-4 border-background-light dark:border-background-dark z-10"></div>
-<div class="hidden md:block w-1/2"></div>
-<div class="w-full md:w-1/2 flex justify-start pl-0 md:pl-12">
-<div class="glass-card p-6 rounded-xl max-w-md shadow-xl transition-all duration-500 group-hover:scale-[1.02]">
-<div class="w-full h-64 rounded-lg bg-cover bg-center mb-4" data-alt="cozy living room with rain outside window" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCf2d4W_3_mXH0-Mu1wQKHgbe77mDhKfutxszWUfXyPKIPpAxP90_8bLsc077IVY8fuPtsewydOpn47MKfQMreHv9aIwFIlWFemszVxkr_BFdYSD2oH5Tkz6uRPMK2twuvo9emgzcHpWdELMaFCKn-DJVmX-JNuBSjzaC9bcHzXRH3wXjKlgX8SQ2l6gHL1Kq9oonddGSDAg-Cbv8HS1xzbEcTuLDpGBT-SYCj10UjwRrSpPb-LL5htIb1Dm1S57Ms0IsCe2FBGKZY");'></div>
-<span class="text-accent-rose text-sm font-bold tracking-widest uppercase">Winter 2022</span>
-<h3 class="text-2xl font-bold mt-2 mb-3">Growing Stronger</h3>
-<p class="text-[#7b766f] dark:text-gray-400 font-light leading-relaxed">
-                                Through the rainy days and difficult challenges, we found our home in each other. Strength isn't just about the peaks, but the valleys too.
-                            </p>
-</div>
-</div>
-</div>
-<!-- Milestone 5: Center Ending -->
-<div class="relative flex flex-col items-center justify-center gap-8 pt-12">
-<div class="absolute left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-primary animate-pulse z-10"></div>
-<div class="mt-12 text-center max-w-lg glass-card p-10 rounded-2xl border-2 border-primary/30">
-<div class="size-20 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6">
-<span class="material-symbols-outlined text-4xl text-accent-rose">cake</span>
-</div>
-<h2 class="text-3xl font-black mb-4">Happy Birthday, My Love!</h2>
-<p class="text-lg opacity-80 mb-8">
-                            Today is just another chapter in our infinite book. I can't wait to see what the next year brings us. 
-                        </p>
-<button class="w-full bg-primary text-[#151513] py-4 rounded-xl font-bold hover:brightness-95 transition-all">
-                            View Your Birthday Wishes
-                        </button>
-</div>
-</div>
-</div>
-</section>
-</main>
-<!-- Floating Navigation Dock -->
-<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50">
-<div class="glass-card px-6 py-3 rounded-full flex items-center gap-8 shadow-2xl border border-white/20">
-<button class="flex flex-col items-center gap-1 group">
-<span class="material-symbols-outlined text-accent-rose group-hover:scale-110 transition-transform">home</span>
-<span class="text-[10px] uppercase tracking-tighter opacity-70">Home</span>
-</button>
-<button class="flex flex-col items-center gap-1 group text-primary">
-<span class="material-symbols-outlined fill-1 group-hover:scale-110 transition-transform">auto_stories</span>
-<span class="text-[10px] uppercase tracking-tighter opacity-100 font-bold">Story</span>
-</button>
-<div class="w-px h-6 bg-gray-300 dark:bg-gray-700"></div>
-<button class="flex flex-col items-center gap-1 group">
-<span class="material-symbols-outlined group-hover:scale-110 transition-transform">photo_library</span>
-<span class="text-[10px] uppercase tracking-tighter opacity-70">Gallery</span>
-</button>
-<button class="flex flex-col items-center gap-1 group">
-<span class="material-symbols-outlined group-hover:scale-110 transition-transform">celebration</span>
-<span class="text-[10px] uppercase tracking-tighter opacity-70">Wishes</span>
-</button>
-</div>
-</div>
-</body></html>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-[#151513] dark:text-white transition-colors duration-300">
+    <main class="pt-16 pb-32 overflow-x-hidden">
+      <!-- Hero Section -->
+      <section class="max-w-[1100px] mx-auto px-6 pt-20 pb-12">
+        <div
+          class="relative overflow-hidden rounded-xl h-[500px] flex flex-col items-center justify-center text-center p-8 bg-cover bg-center"
+          data-alt="romantic soft sunset beach background"
+          style="
+            background-image: linear-gradient(
+                rgba(0, 0, 0, 0.3),
+                rgba(0, 0, 0, 0.5)
+              ),
+            url('assets/fotoprepare1.png');
+                        "
+          <div class="z-10 max-w-2xl">
+            <h1
+              class="text-white text-5xl md:text-7xl font-extrabold mb-6 tracking-tighter">
+              Where It All Began...
+            </h1>
+            <p
+              class="text-white/90 text-lg md:text-xl font-light mb-10 leading-relaxed">
+              A cinematic walk through our favorite moments, shared laughs, and
+              the beautiful milestones of our life together.
+            </p>
+            <button
+              onclick="document.querySelector('.relative.flex.flex-col.md\\:flex-row.items-center.justify-center.gap-8.group').scrollIntoView({behavior: 'smooth'})"
+              class="bg-accent-rose hover:bg-[#b88676] text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg transition-all hover:scale-105 active:scale-95 flex items-center gap-2 mx-auto">
+              Scroll to 
+              <span class="material-symbols-outlined">expand_more</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Vertical Timeline Section -->
+      <section class="relative max-w-[1200px] mx-auto px-6 py-20">
+        <!-- Central Vertical Line -->
+        <div
+          class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[2px] timeline-line opacity-30"></div>
+        <div class="space-y-24">
+          <!-- Milestone 1: Left Card -->
+          <div
+            class="relative flex flex-col md:flex-row items-center justify-center gap-8 group">
+            <div
+              class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-accent-rose border-4 border-background-light dark:border-background-dark z-10"></div>
+            <div class="w-full md:w-1/2 flex justify-end pr-0 md:pr-12">
+              <div
+                class="glass-card p-6 rounded-xl max-w-md shadow-xl transition-all duration-500 group-hover:scale-[1.02]">
+                <div
+                  class="w-full h-64 rounded-lg bg-cover bg-center mb-4"
+                  data-alt="two people meeting at a cozy bookstore cafe"
+                  style="
+                    background-image: url('./assets/firstmeet.png');
+                  "
+                ></div>
+                <h3 class="text-2xl font-bold mt-2 mb-3">First Date</h3>
+                <p
+                  class="text-[#7b766f] dark:text-gray-400 font-light leading-relaxed">
+                  Inget bgt inimah first date, pertama kalinya kita keluar buat nonton,
+                  terus kita kelewatan filmnya karena kamu kelewatan tempatnya, belom shalat,kunci motor ketinggalan.
+                  abistu kita keliling lippo yg gada apa apanya itu
+                </p>
+              </div>
+            </div>
+            <div class="hidden md:block w-1/2"></div>
+          </div>
+          <!-- Milestone 2: Right Card -->
+          <div
+            class="relative flex flex-col md:flex-row items-center justify-center gap-8 group">
+            <div
+              class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-accent-rose border-4 border-background-light dark:border-background-dark z-10"></div>
+            <div class="hidden md:block w-1/2"></div>
+            <div class="w-full md:w-1/2 flex justify-start pl-0 md:pl-12">
+              <div
+                class="glass-card p-6 rounded-xl max-w-md shadow-xl transition-all duration-500 group-hover:scale-[1.02]">
+                <div
+                  class="w-full h-64 rounded-lg bg-cover bg-center mb-4"
+                  data-alt="romantic candlelit dinner on a balcony"
+                  style="
+                    background-image: url('./assets/firsttimemarugame.png');
+                  "></div>
+                <h3 class="text-2xl font-bold mt-2 mb-3">Our First Date</h3>
+                <p
+                  class="text-[#7b766f] dark:text-gray-400 font-light leading-relaxed">
+                  Pertama kalinya kamu mam marugameeeee, lucu bgtt pas kita pesen ocha tp pas refill kita ambil lemon tea krn gasuka ochaa (waktu itu kakikuu sakit huhuu)
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Milestone 3: Left Card -->
+          <div
+            class="relative flex flex-col md:flex-row items-center justify-center gap-8 group">
+            <div
+              class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-accent-rose border-4 border-background-light dark:border-background-dark z-10"></div>
+            <div class="w-full md:w-1/2 flex justify-end pr-0 md:pr-12">
+              <div
+                class="glass-card p-6 rounded-xl max-w-md shadow-xl transition-all duration-500 group-hover:scale-[1.02]">
+                <div
+                  class="w-full h-64 rounded-lg bg-cover bg-center mb-4"
+                  data-alt="couple hiking mountain trails at sunrise"
+                  style="
+                    background-image: url('./assets/fotoprepare1.png');
+                  "></div>
+                <h3 class="text-2xl font-bold mt-2 mb-3">
+                  Ini foto pertama kita bareng
+                </h3>
+                <p
+                  class="text-[#7b766f] dark:text-gray-400 font-light leading-relaxed">
+                  Pas ini kita beneran pen date tanpa laptop, kita quality time bgt tp aku kesel km fokus ke bricks aku ga diperhatiin. but im still happy krn bisa sama kamu
+                </p>
+              </div>
+            </div>
+            <div class="hidden md:block w-1/2"></div>
+          </div>
+          <!-- Milestone 4: Right Card -->
+          <div
+            class="relative flex flex-col md:flex-row items-center justify-center gap-8 group">
+            <div
+              class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-accent-rose border-4 border-background-light dark:border-background-dark z-10"></div>
+            <div class="hidden md:block w-1/2"></div>
+            <div class="w-full md:w-1/2 flex justify-start pl-0 md:pl-12">
+              <div
+                class="glass-card p-6 rounded-xl max-w-md shadow-xl transition-all duration-500 group-hover:scale-[1.02]">
+                <div
+                  class="w-full h-64 rounded-lg bg-cover bg-center mb-4"
+                  data-alt="cozy living room with rain outside window"
+                  style="
+                    background-image: url('./assets/anniv.png');
+                  "></div>
+                <h3 class="text-2xl font-bold mt-2 mb-3">Growing Stronger</h3>
+                <p
+                  class="text-[#7b766f] dark:text-gray-400 font-light leading-relaxed">
+                  Meskipun ngerayainnya h-sebulan bgt gapapa, krn pas anniv harus LDR. lovv uu babee
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Milestone 5: Center Ending -->
+          <div
+            class="relative flex flex-col items-center justify-center gap-8 pt-12">
+            <div
+              class="absolute left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-primary animate-pulse z-10"></div>
+            <div
+              class="mt-12 text-center max-w-lg glass-card p-10 rounded-2xl border-2 border-primary/30">
+              <div
+                class="size-20 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                <span
+                  class="material-symbols-outlined text-4xl text-accent-rose"
+                  >cake</span
+                >
+              </div>
+              <h2 class="text-3xl font-black mb-4">Happy Birthday, My Love!</h2>
+              <p class="text-lg opacity-80 mb-8">
+                Today is just another chapter in our infinite book. I can't wait
+                to see what the next year brings us.
+              </p>
+              <a
+                href="polaroid.html"
+                class="w-full bg-primary text-[#151513] py-4 rounded-xl font-bold hover:brightness-95 transition-all inline-block text-center">
+                Lov youu sayanggg
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50">
+      <div
+        class="glass-card px-6 py-3 rounded-full flex items-center gap-4 shadow-2xl border border-white/20">
+        <a
+          href="landing_page.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">home</span>
+        </a>
+        <a
+          href="our_story.html"
+          class="p-3 text-accent bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">auto_stories</span>
+        </a>
+        <a
+          href="landing_quiz.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">psychology</span>
+        </a>
+        <a
+          href="polaroid.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">photo_library</span>
+        </a>
+        <a
+          href="bucket_list.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">list_alt</span>
+        </a>
+        <a
+          href="letter.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">mail</span>
+        </a>
+        <a
+          href="open_when.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">inventory_2</span>
+        </a>
+        <a
+          href="lovu.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">favorite</span>
+        </a>
+        <a
+          href="spotify.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">music_note</span>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>

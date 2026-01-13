@@ -1,246 +1,425 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Open When Vault | A Birthday Tribute</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#d2c5b2",
-                        "terracotta": "#CC9988",
-                        "parchment": "#FAF9F6",
-                        "background-light": "#f8f8f7",
-                        "background-dark": "#1c1a17",
-                    },
-                    fontFamily: {
-                        "display": ["Plus Jakarta Sans", "sans-serif"]
-                    },
-                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
-                },
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Open When Vault | A Birthday Tribute</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet" />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#d2c5b2",
+              terracotta: "#CC9988",
+              parchment: "#FAF9F6",
+              "background-light": "#f8f8f7",
+              "background-dark": "#1c1a17",
             },
-        }
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "1rem",
+              xl: "1.5rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
     </script>
-<style>body {
-    font-family: "Plus Jakarta Sans", sans-serif;
-    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCKcMHYK5ixgdiDr8FdtWlcw2yekrQRKR3iedlQIfX-QayzV6zfX5gBdMsytn1OdNmM9mxZ5tUfdwClW2gCZH3vRJ4xq3xWrgkJJkYR3J5_np4cHlBPYeBJ3C63PfyAN60gflfRs0NTVAGDYcmNc7bswuSoJDs4IPepjdAFGPDwLsH-4s055O_HVJ5v22a4evAfQm_2GF8vaX8bt5My2mLErwbdwABCJKwxmp75ken6W-5_9sRjHXN6NCbWn-b02BQtqKY3sEaf1wc)
-    }
-.glass-card {
-    background: rgba(210, 197, 178, 0.2);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.3)
-    }
-.envelope-card:hover {
-    transform: translatey(-8px);
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02)
-    }
-.wax-seal {
-    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(204, 153, 136, 0.3)
-    }
-.floating-dock {
-    background: rgba(255, 255, 255, 0.7);
-    backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.5)
-    }
-/* Custom cursor simulation for visual style */
-.cursor-glow {
-    width: 20px;
-    height: 20px;
-    background: #C98;
-    filter: blur(15px);
-    border-radius: 50%;
-    position: fixed;
-    pointer-events: none;
-    z-index: 9999;
-    opacity: 0.4
-    }</style>
-</head>
-<body class="bg-background-light dark:bg-background-dark min-h-screen text-[#151513] transition-colors duration-300">
-<div class="cursor-glow hidden lg:block"></div>
-<!-- Header Section -->
-<div class="layout-container flex flex-col items-center">
-<header class="w-full max-w-5xl px-6 pt-12 pb-6 flex flex-col items-center text-center">
-<div class="mb-4 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 text-terracotta font-medium text-xs tracking-widest uppercase">
-<span class="material-symbols-outlined text-sm">favorite</span>
-                Est. 2021
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCKcMHYK5ixgdiDr8FdtWlcw2yekrQRKR3iedlQIfX-QayzV6zfX5gBdMsytn1OdNmM9mxZ5tUfdwClW2gCZH3vRJ4xq3xWrgkJJkYR3J5_np4cHlBPYeBJ3C63PfyAN60gflfRs0NTVAGDYcmNc7bswuSoJDs4IPepjdAFGPDwLsH-4s055O_HVJ5v22a4evAfQm_2GF8vaX8bt5My2mLErwbdwABCJKwxmp75ken6W-5_9sRjHXN6NCbWn-b02BQtqKY3sEaf1wc);
+      }
+      .glass-card {
+        background: rgba(210, 197, 178, 0.2);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+      .envelope-card:hover {
+        transform: translatey(-8px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05),
+          0 10px 10px -5px rgba(0, 0, 0, 0.02);
+      }
+      .wax-seal {
+        box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1),
+          0 4px 6px rgba(204, 153, 136, 0.3);
+      }
+      .floating-dock {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+      }
+      /* Custom cursor simulation for visual style */
+      .cursor-glow {
+        width: 20px;
+        height: 20px;
+        background: #c98;
+        filter: blur(15px);
+        border-radius: 50%;
+        position: fixed;
+        pointer-events: none;
+        z-index: 9999;
+        opacity: 0.4;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark min-h-screen text-[#151513] transition-colors duration-300">
+    <div class="cursor-glow hidden lg:block"></div>
+    <!-- Header Section -->
+    <div class="layout-container flex flex-col items-center">
+      <header
+        class="w-full max-w-5xl px-6 pt-12 pb-6 flex flex-col items-center text-center">
+        <div
+          class="mb-4 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 text-terracotta font-medium text-xs tracking-widest uppercase">
+          <span class="material-symbols-outlined text-sm">favorite</span>
+            Happy Birthday Sayang!
+        </div>
+        <h1
+          class="text-4xl md:text-6xl font-extrabold tracking-tight text-[#151513] dark:text-white mb-4">
+          The Vault of Us
+        </h1>
+        <p
+          class="max-w-xl text-[#7b766f] dark:text-gray-400 text-lg leading-relaxed">
+          A collection of digital envelopes preserved for the moments you need
+          them most. Each seal holds a fragment of us.
+        </p>
+      </header>
+      <!-- Progress Section -->
+      <div class="w-full max-w-md px-6 mb-12">
+        <div class="flex flex-col gap-3 glass-card p-6 rounded-2xl">
+          <div class="h-1.5 w-full rounded-full bg-primary/20 overflow-hidden">
+            <div
+              class="h-full bg-terracotta rounded-full transition-all duration-1000"
+              style="width: 42%"></div>
+          </div>
+        </div>
+      </div>
+      <!-- Envelope Grid -->
+      <main class="w-full max-w-6xl px-6 pb-32">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+          <!-- Envelope 1 -->
+          <button
+            onclick="openEnvelope(1)"
+            class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500 overflow-hidden">
+            <div
+              class="absolute inset-0 bg-gradient-to-b from-transparent to-black/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div
+              class="relative z-10 flex flex-col items-center p-8 text-center">
+              <div
+                class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-3xl">mail</span>
+              </div>
+              <h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">
+                Open when you're stressed
+              </h3>
+              <p class="text-xs text-[#7b766f] dark:text-gray-400 italic">
+                Click to break the seal
+              </p>
             </div>
-<h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-[#151513] dark:text-white mb-4">
-                The Vault of Us
-            </h1>
-<p class="max-w-xl text-[#7b766f] dark:text-gray-400 text-lg leading-relaxed">
-                A collection of digital envelopes preserved for the moments you need them most. 
-                Each seal holds a fragment of us.
-            </p>
-</header>
-<!-- Progress Section -->
-<div class="w-full max-w-md px-6 mb-12">
-<div class="flex flex-col gap-3 glass-card p-6 rounded-2xl">
-<div class="flex gap-6 justify-between items-end">
-<div>
-<p class="text-[#151513] dark:text-white text-sm font-semibold uppercase tracking-wider">Memories Unlocked</p>
-<p class="text-[#7b766f] dark:text-gray-400 text-xs">A journey through our favorite days</p>
-</div>
-<p class="text-terracotta text-lg font-bold">5/12</p>
-</div>
-<div class="h-1.5 w-full rounded-full bg-primary/20 overflow-hidden">
-<div class="h-full bg-terracotta rounded-full transition-all duration-1000" style="width: 42%;"></div>
-</div>
-</div>
-</div>
-<!-- Envelope Grid -->
-<main class="w-full max-w-6xl px-6 pb-32">
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-<!-- Envelope 1 -->
-<button class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500 overflow-hidden">
-<div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-<div class="relative z-10 flex flex-col items-center p-8 text-center">
-<div class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-3xl">mail</span>
-</div>
-<h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">Open when you're stressed</h3>
-<p class="text-xs text-[#7b766f] dark:text-gray-400 italic">Click to break the seal</p>
-</div>
-<div class="absolute bottom-4 right-4 text-primary/40 select-none">
-<span class="material-symbols-outlined text-6xl rotate-12">local_post_office</span>
-</div>
-</button>
-<!-- Envelope 2 -->
-<button class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
-<div class="relative z-10 flex flex-col items-center p-8 text-center">
-<div class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-3xl">bedtime</span>
-</div>
-<h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">Open when you can't sleep</h3>
-<p class="text-xs text-[#7b766f] dark:text-gray-400 italic">Click to break the seal</p>
-</div>
-<div class="absolute bottom-4 right-4 text-primary/40 select-none">
-<span class="material-symbols-outlined text-6xl -rotate-6">auto_awesome</span>
-</div>
-</button>
-<!-- Envelope 3 -->
-<button class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
-<div class="relative z-10 flex flex-col items-center p-8 text-center">
-<div class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-3xl">mood_bad</span>
-</div>
-<h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">Open when we're apart</h3>
-<p class="text-xs text-[#7b766f] dark:text-gray-400 italic">Click to break the seal</p>
-</div>
-<div class="absolute bottom-4 right-4 text-primary/40 select-none">
-<span class="material-symbols-outlined text-6xl rotate-45">flight_takeoff</span>
-</div>
-</button>
-<!-- Envelope 4 (Unlocked State Example) -->
-<div class="group relative flex flex-col aspect-[4/5] bg-white dark:bg-[#252320] rounded-xl overflow-hidden shadow-sm border border-primary/20">
-<div class="h-1/2 bg-cover bg-center" data-alt="Couple laughing together on a park bench" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKjwjbAopE4JqPn-DwVRFInTbWRKHgHajxBraNDHFVQt7_ZjIYP5aZyygc4VrTrQZRvBWB55EmyhH5uPD78cgrrt2hZRdrHEQUJs7p-CHmP3x8q2ZoFtjPSUASaf50jyntnnCZzG2yx6_AWTNHlvd9GmXPlzimehXDBRyQ5eizTaSXDkRx5_DTQHyI0-iDB2Jtm8ev-EaHNgpv4yeNQU7iSrkGSmM2dR50XbLzwx8aXnNA3_rQheNnpHm6HuoFAukltjNMr0i3uAw");'></div>
-<div class="p-6 flex flex-col justify-between flex-1">
-<div>
-<div class="flex items-center gap-1 text-terracotta mb-2">
-<span class="material-symbols-outlined text-sm">lock_open</span>
-<span class="text-[10px] font-bold uppercase tracking-widest">Unlocked</span>
-</div>
-<h3 class="font-bold text-base text-[#151513] dark:text-white">The Laughing Reminisce</h3>
-<p class="text-xs text-[#7b766f] dark:text-gray-400 mt-2 line-clamp-3">Remember that time we tried to make pasta from scratch and it turned into a giant dough ball? I'm still laughing thinking about your face...</p>
-</div>
-<button class="mt-4 text-xs font-bold text-terracotta uppercase tracking-widest flex items-center gap-1 hover:gap-2 transition-all">
-                            Read more <span class="material-symbols-outlined text-sm">arrow_forward</span>
-</button>
-</div>
-</div>
-<!-- Envelope 5 -->
-<button class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
-<div class="relative z-10 flex flex-col items-center p-8 text-center">
-<div class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-3xl">sentiment_very_satisfied</span>
-</div>
-<h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">Open when you need a laugh</h3>
-<p class="text-xs text-[#7b766f] dark:text-gray-400 italic">Click to break the seal</p>
-</div>
-</button>
-<!-- Envelope 6 -->
-<button class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
-<div class="relative z-10 flex flex-col items-center p-8 text-center">
-<div class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-3xl">celebration</span>
-</div>
-<h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">Open when you're proud</h3>
-<p class="text-xs text-[#7b766f] dark:text-gray-400 italic">Click to break the seal</p>
-</div>
-</button>
-<!-- Envelope 7 -->
-<button class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
-<div class="relative z-10 flex flex-col items-center p-8 text-center">
-<div class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-3xl">favorite</span>
-</div>
-<h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">Open for a reminder</h3>
-<p class="text-xs text-[#7b766f] dark:text-gray-400 italic">Click to break the seal</p>
-</div>
-</button>
-<!-- Envelope 8 -->
-<button class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
-<div class="relative z-10 flex flex-col items-center p-8 text-center">
-<div class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-3xl">wb_sunny</span>
-</div>
-<h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">Open when it's sunny</h3>
-<p class="text-xs text-[#7b766f] dark:text-gray-400 italic">Click to break the seal</p>
-</div>
-</button>
-</div>
-</main>
-<!-- Floating Dock Navigation -->
-<nav class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50">
-<div class="floating-dock flex items-center gap-2 p-2 rounded-full shadow-xl">
-<a class="p-4 rounded-full hover:bg-primary/20 text-[#151513] dark:text-[#151513] transition-colors flex flex-col items-center" href="#">
-<span class="material-symbols-outlined">home</span>
-<span class="text-[8px] font-bold uppercase mt-1">Home</span>
-</a>
-<a class="p-4 rounded-full bg-primary text-white shadow-lg flex flex-col items-center" href="#">
-<span class="material-symbols-outlined">auto_awesome_motion</span>
-<span class="text-[8px] font-bold uppercase mt-1">Vault</span>
-</a>
-<a class="p-4 rounded-full hover:bg-primary/20 text-[#151513] transition-colors flex flex-col items-center" href="#">
-<span class="material-symbols-outlined">timeline</span>
-<span class="text-[8px] font-bold uppercase mt-1">Story</span>
-</a>
-<a class="p-4 rounded-full hover:bg-primary/20 text-[#151513] transition-colors flex flex-col items-center" href="#">
-<span class="material-symbols-outlined">music_note</span>
-<span class="text-[8px] font-bold uppercase mt-1">Songs</span>
-</a>
-<div class="w-[1px] h-8 bg-black/10 mx-2"></div>
-<div class="bg-cover bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-white" data-alt="Profile picture of partner" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA7BW_LGedP-ayvsdJcFFw0zB1hzfvQbXLKgSyzPwrKAtyQ67pMNS4jwWHAX2ij4btGfvMCZ4doB43p-rYger-YbAXsJ6qAYSkm9BfRgt7tcoPyBpA6HcKLRJ7fYhvLy4tiU-2gTjDT_YYN4c4DeCk3KT6BkZki7K6RcPuY8hr2O6lxaY-UDD9oRjGQonaa3uBbZbZ8Ox1DgIsvTWaM0Cc9vzhngjoYfi_3HNplVW0ZDHL6AItyf7M87NrH7HkLToyCdstUFFHQ7OU");'></div>
-</div>
-</nav>
-</div>
-<!-- Hidden Modal (Simulation of reveal) - Hidden by default in real flow -->
-<div class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-white/40 backdrop-blur-xl hidden">
-<div class="bg-white dark:bg-[#1c1a17] w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl relative">
-<button class="absolute top-6 right-6 z-10 w-10 h-10 rounded-full bg-white/80 flex items-center justify-center text-terracotta hover:bg-terracotta hover:text-white transition-colors">
-<span class="material-symbols-outlined">close</span>
-</button>
-<div class="h-64 sm:h-80 bg-cover bg-center" data-alt="Abstract soft romantic golden hour photo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkAYB_Ogj19KhMzPyU4eg1DkLlMxDyJWpr1dz4IhZeBlP6IMPVsL9vDSSZjaZds8otfoIWm1qCJxeqVG9rsKDOFgHfR_iQJdBKlE3Td03NWgd9ZnsQzxCEHda6NyH94JBZVCK_eb2B94ZJq1xpHFIP35kxwuVweEnaF2CxisYk0sZfgqb-a2r14dwW_hp7T7oQr3BdiRxrRPT5fYHJgYyqugy_na4MtLtT4kBwjXKSdptUuYO9DiZ54sL5sKyKpan9Cg2oZtYRrbw");'></div>
-<div class="p-8 sm:p-12 text-center">
-<div class="flex justify-center mb-6">
-<span class="material-symbols-outlined text-terracotta text-5xl animate-pulse">favorite</span>
-</div>
-<h2 class="text-3xl font-bold mb-4 text-[#151513] dark:text-white">To my favorite person,</h2>
-<p class="text-[#7b766f] dark:text-gray-400 leading-relaxed text-lg italic">
-                    "I hope this message finds you when you need it most. Just a small reminder that your strength inspires me every single day. Even on the toughest days, remember how much you are loved."
-                </p>
-<div class="mt-8 pt-8 border-t border-primary/20 flex justify-between items-center text-xs font-bold uppercase tracking-widest text-primary">
-<span>Oct 14, 2023</span>
-<span>With Love, Always</span>
-</div>
-</div>
-</div>
-</div>
-</body></html>
+            <div class="absolute bottom-4 right-4 text-primary/40 select-none">
+              <span class="material-symbols-outlined text-6xl rotate-12"
+                >local_post_office</span
+              >
+            </div>
+          </button>
+          <!-- Envelope 2 -->
+          <button
+            onclick="openEnvelope(2)"
+            class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
+            <div
+              class="relative z-10 flex flex-col items-center p-8 text-center">
+              <div
+                class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-3xl">bedtime</span>
+              </div>
+              <h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">
+                Open when you can't sleep
+              </h3>
+              <p class="text-xs text-[#7b766f] dark:text-gray-400 italic">
+                Click to break the seal
+              </p>
+            </div>
+            <div class="absolute bottom-4 right-4 text-primary/40 select-none">
+              <span class="material-symbols-outlined text-6xl -rotate-6"
+                >auto_awesome</span
+              >
+            </div>
+          </button>
+          <!-- Envelope 3 -->
+          <button
+            onclick="openEnvelope(3)"
+            class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
+            <div
+              class="relative z-10 flex flex-col items-center p-8 text-center">
+              <div
+                class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-3xl">mood_bad</span>
+              </div>
+              <h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">
+                Open when we're apart
+              </h3>
+              <p class="text-xs text-[#7b766f] dark:text-gray-400 italic">
+                Click to break the seal
+              </p>
+            </div>
+            <div class="absolute bottom-4 right-4 text-primary/40 select-none">
+              <span class="material-symbols-outlined text-6xl rotate-45"
+                >flight_takeoff</span
+              >
+            </div>
+          </button>
+          <!-- Envelope 5 -->
+          <button
+            onclick="openEnvelope(5)"
+            class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
+            <div
+              class="relative z-10 flex flex-col items-center p-8 text-center">
+              <div
+                class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-3xl"
+                  >sentiment_very_satisfied</span
+                >
+              </div>
+              <h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">
+                Open when you need a laugh
+              </h3>
+              <p class="text-xs text-[#7b766f] dark:text-gray-400 italic">
+                Click to break the seal
+              </p>
+            </div>
+          </button>
+          <!-- Envelope 6 -->
+          <button
+            onclick="openEnvelope(6)"
+            class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
+            <div
+              class="relative z-10 flex flex-col items-center p-8 text-center">
+              <div
+                class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-3xl"
+                  >celebration</span
+                >
+              </div>
+              <h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">
+                Open when you're proud
+              </h3>
+              <p class="text-xs text-[#7b766f] dark:text-gray-400 italic">
+                Click to break the seal
+              </p>
+            </div>
+          </button>
+          <!-- Envelope 7 -->
+          <button
+            onclick="openEnvelope(7)"
+            class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
+            <div
+              class="relative z-10 flex flex-col items-center p-8 text-center">
+              <div
+                class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-3xl">favorite</span>
+              </div>
+              <h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">
+                Open for a reminder
+              </h3>
+              <p class="text-xs text-[#7b766f] dark:text-gray-400 italic">
+                Click to break the seal
+              </p>
+            </div>
+          </button>
+          <!-- Envelope 8 -->
+          <button
+            onclick="openEnvelope(8)"
+            class="envelope-card group relative flex flex-col items-center justify-center aspect-[4/5] bg-primary/40 dark:bg-primary/10 rounded-xl transition-all duration-500">
+            <div
+              class="relative z-10 flex flex-col items-center p-8 text-center">
+              <div
+                class="wax-seal w-14 h-14 rounded-full bg-terracotta flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-3xl">wb_sunny</span>
+              </div>
+              <h3 class="font-bold text-lg text-[#151513] dark:text-white mb-2">
+                Open when it's sunny
+              </h3>
+              <p class="text-xs text-[#7b766f] dark:text-gray-400 italic">
+                Click to break the seal
+              </p>
+            </div>
+          </button>
+        </div>
+      </main>
+      <div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50">
+      <div
+        class="glass-card px-6 py-3 rounded-full flex items-center gap-4 shadow-2xl border border-white/20">
+        <a
+          href="landing_page.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">home</span>
+        </a>
+        <a
+          href="our_story.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">auto_stories</span>
+        </a>
+        <a
+          href="landing_quiz.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">psychology</span>
+        </a>
+        <a
+          href="polaroid.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">photo_library</span>
+        </a>
+        <a
+          href="bucket_list.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">list_alt</span>
+        </a>
+        <a
+          href="letter.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">mail</span>
+        </a>
+        <a
+          href="open_when.html"
+            class="p-3 text-accent bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">inventory_2</span>
+        </a>
+        <a
+          href="lovu.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">favorite</span>
+        </a>
+        <a
+          href="spotify.html"
+          class="p-3 text-stone-500 hover:text-accent hover:bg-accent/10 rounded-full transition-all">
+          <span class="material-symbols-outlined">music_note</span>
+        </a>
+      </div>
+    </div>
+    </div>
+    <!-- Hidden Modal (Simulation of reveal) - Hidden by default in real flow -->
+    <div
+      class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-white/40 backdrop-blur-xl hidden">
+      <div
+        class="bg-white dark:bg-[#1c1a17] w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl relative">
+        <button
+          class="absolute top-6 right-6 z-10 w-10 h-10 rounded-full bg-white/80 flex items-center justify-center text-terracotta hover:bg-terracotta hover:text-white transition-colors">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+        <div
+          class="h-64 sm:h-80 bg-cover bg-center"
+          data-alt="Abstract soft romantic golden hour photo"
+          style="
+            background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCkAYB_Ogj19KhMzPyU4eg1DkLlMxDyJWpr1dz4IhZeBlP6IMPVsL9vDSSZjaZds8otfoIWm1qCJxeqVG9rsKDOFgHfR_iQJdBKlE3Td03NWgd9ZnsQzxCEHda6NyH94JBZVCK_eb2B94ZJq1xpHFIP35kxwuVweEnaF2CxisYk0sZfgqb-a2r14dwW_hp7T7oQr3BdiRxrRPT5fYHJgYyqugy_na4MtLtT4kBwjXKSdptUuYO9DiZ54sL5sKyKpan9Cg2oZtYRrbw');
+          "></div>
+        <div class="p-8 sm:p-12 text-center">
+          <div class="flex justify-center mb-6">
+            <span
+              class="material-symbols-outlined text-terracotta text-5xl animate-pulse"
+              >favorite</span
+            >
+          </div>
+          <h2 class="text-3xl font-bold mb-4 text-[#151513] dark:text-white">
+            To my favorite person,
+          </h2>
+          <p
+            class="text-[#7b766f] dark:text-gray-400 leading-relaxed text-lg italic">
+            "I hope this message finds you when you need it most. Just a small
+            reminder that your strength inspires me every single day. Even on
+            the toughest days, remember how much you are loved."
+          </p>
+          <div
+            class="mt-8 pt-8 border-t border-primary/20 flex justify-between items-center text-xs font-bold uppercase tracking-widest text-primary">
+            <span>Jan 14,2026</span>
+            <span>With Love, Naema</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      function openEnvelope(envelopeNumber) {
+        const messages = {
+          1: {
+            image:
+              "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=800&fit=crop",
+            message:
+              "Kalau kamu lagi baca ini, berarti hari kamu lagi terasa berat ya sayanng? Napas dulu bentar. Inget ya, kamu itu lebih kuat dari masalah apapun yang lagi kamu hadapin. Jangan terlalu keras sama diri sendiri. Kalau sudah luang, telepon aku ya? I'm here to listen, or just to be quiet with you. Proud of you mas arjiku sayang!",
+          },
+          2: {
+            image:
+              "https://images.unsplash.com/photo-1511295742362-92c96b1cf484?w=600&h=800&fit=crop",
+            message:
+              "Sayang gabisa bobo ya? Coba letakin HP-nya, tutup mata, terus dengerin lagu Nothing dari Bruno Major. Bayangin kita lagi duduk berdua nggak ngapa-ngapain. Dunianya lagi istirahat, kamu juga harus. Tidur ya, besok kita buat memori bagus lagi. Goodnight, my favorite person",
+          },
+          3: {
+            image:
+              "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600&h=800&fit=crop",
+            message:
+              "Boikot LDR, You’re always just a thought away. Aku lagi kangen kamuuuuu everyydayy plss, kangen ketemuuu. Anggap pesan ini sebagai peluk. I’m counting the days until I can see you again!",
+          },
+          5: {
+            image:
+              "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&h=800&fit=crop",
+            message:
+              "lesgoo call aku ayoo kitaa shareee reels ig bareng, i know obat kamu kan emg call ma ak wlee",
+          },
+          6: {
+            image:
+              "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600&h=800&fit=crop",
+            message:
+              "YEEAY! I knew you could do it! Aku nggak pernah ragu sama kamu. Kamu pantes dapetin semua keberhasilan ini karena kerja keras kamu emang keren. Goodjob babee. Celebrate this moment, dan jangan lupa kasih self-reward ya (buat ak tapi hehe)! Aku bakal jadi orang pertama yang sorak paling kenceng buat kamu!",
+          },
+          7: {
+            image:
+              "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&h=800&fit=crop",
+            message:
+              "Kamu itu berharga. Kamu itu cukup. Kamu itu alasan duniaku jadi jauh lebih seru. Makasih ya sayang udah lahir dan udah milih buat jalan bareng aku. You’re not just my boyfriend, you’re my home. I love you bocil",
+          },
+          8: {
+            image:
+              "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=800&fit=crop",
+            message:
+              "jangan lupa minum air putih yang banyak, pakai sunscreen, dan jangan lupa bahagia. Enjoy the sun, and remember that I’m always rooting for you under the same sky!",
+          },
+        };
+
+        const data = messages[envelopeNumber];
+        if (data) {
+          const modal = document.createElement("div");
+          modal.className =
+            "fixed inset-0 bg-black/80 flex items-center justify-center z-50 p-4";
+          modal.innerHTML = `
+            <div class="bg-white dark:bg-background-dark rounded-2xl max-w-md w-full overflow-hidden shadow-2xl">
+              <img src="${data.image}" alt="Memory" class="w-full h-64 object-cover">
+              <div class="p-6">
+                <p class="text-[#7b766f] dark:text-gray-300 leading-relaxed italic text-center">${data.message}</p>
+                <button onclick="this.parentElement.parentElement.parentElement.remove()" class="w-full mt-6 bg-terracotta text-white py-3 rounded-xl font-bold hover:bg-terracotta/90 transition-all">
+                  Close with Love
+                </button>
+              </div>
+            </div>
+          `;
+          document.body.appendChild(modal);
+        }
+      }
+    </script>
+  </body>
+</html>
