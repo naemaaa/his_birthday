@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reasons I Love You | Birthday Tribute</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d2c5b2",
+                        "accent": "#CC9988",
+                        "background-light": "#FAF9F6",
+                        "background-dark": "#1c1a17",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="%23CC9988"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>') 10 10, auto;
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            grid-auto-rows: 20px;
+            gap: 24px;
+        }
+        .masonry-item-short { grid-row-end: span 8; }
+        .masonry-item-medium { grid-row-end: span 12; }
+        .masonry-item-long { grid-row-end: span 16; }
+        .masonry-item-image { grid-row-end: span 14; }
+        
+        .glass-card {
+            background: rgba(210, 197, 178, 0.1);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(210, 197, 178, 0.3);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .glass-card:hover {
+            transform: scale(1.03) translateY(-5px);
+            background: rgba(210, 197, 178, 0.15);
+            box-shadow: 0 20px 40px rgba(30, 27, 24, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#1c1a17] dark:text-white transition-colors duration-500">
+<div class="flex flex-col min-h-screen">
+<!-- Navigation -->
+<header class="fixed top-0 w-full z-50 px-6 py-4 flex justify-center">
+<nav class="bg-white/70 dark:bg-background-dark/70 backdrop-blur-md px-8 py-3 rounded-full border border-primary/20 flex items-center gap-8 shadow-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent fill-1">celebration</span>
+<span class="font-bold tracking-tight">Tribute</span>
+</div>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-sm font-semibold hover:text-accent transition-colors" href="#">Home</a>
+<a class="text-sm font-semibold text-accent" href="#">Reasons</a>
+<a class="text-sm font-semibold hover:text-accent transition-colors" href="#">Gallery</a>
+<a class="text-sm font-semibold hover:text-accent transition-colors" href="#">Wishes</a>
+</div>
+<button class="flex items-center justify-center p-2 rounded-full bg-primary/20 text-accent">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</nav>
+</header>
+<main class="flex-1 pt-32 pb-40 px-6 max-w-[1200px] mx-auto w-full">
+<!-- Hero Title Section -->
+<div class="mb-16 text-center space-y-4">
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter text-[#1c1a17] dark:text-white">
+                    A Thousand Little <span class="text-accent italic font-light">Things</span>
+</h1>
+<p class="text-lg text-[#7b766f] dark:text-gray-400 max-w-xl mx-auto font-light leading-relaxed">
+                    A digital scrapbook of the quiet moments, the shared laughs, and all the reasons why you mean the world to me.
+                </p>
+</div>
+<!-- Masonry Grid -->
+<div class="masonry-grid">
+<!-- Note 1: Short -->
+<div class="masonry-item-short glass-card rounded-xl p-6 flex flex-col justify-between">
+<p class="text-lg font-medium leading-relaxed italic">"The way you make coffee every morning before I even wake up."</p>
+<div class="flex items-center gap-2 mt-4 text-accent">
+<span class="material-symbols-outlined text-sm">coffee</span>
+<span class="text-xs uppercase tracking-widest font-bold">The Little Things</span>
+</div>
+</div>
+<!-- Note 2: Medium -->
+<div class="masonry-item-medium glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<h3 class="font-bold text-xl mb-3">Your Unwavering Support</h3>
+<p class="text-base text-[#7b766f] dark:text-gray-300 leading-relaxed font-light">
+                            How you always know exactly what to say when I've had a long day at work. You listen without judgment and always offer the best hugs.
+                        </p>
+</div>
+<div class="mt-4 flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-primary border-2 border-white"></div>
+<div class="w-8 h-8 rounded-full bg-accent/40 border-2 border-white"></div>
+</div>
+</div>
+<!-- Image 1 -->
+<div class="masonry-item-image overflow-hidden rounded-xl relative group">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Romantic aesthetic sunset photo of couple" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYCJNqkkN8Hf77F9o9tR_YYIJ5id-F0OxWT6EiaopRi97yY2YIG4Vqea1CdwxXLxh7pNqBL9jw4M5x0n5qwPUAPaJRutuIdlsokRn-3Zb6n6NU0bB3aAZK2ZYu4EgYWfHU_q9_m1IqfWXV5SrKJiWFYu9clX7p8GjO-R3NIeElDQUGXWFJ2ZPrcLPIj6w3DvqiJt8ms-djDc3sVZCT1i3zuS48NgziNXKcYi__XPyaDQ3YSIuJJ0igrgSMPziLtYrtxvxXuFKZuqQ");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+<p class="text-white font-bold">Our Favorite Sunset, 2023</p>
+</div>
+</div>
+<!-- Note 3: Long -->
+<div class="masonry-item-long glass-card rounded-xl p-8 bg-primary/10">
+<span class="material-symbols-outlined text-accent mb-4 text-3xl">format_quote</span>
+<h3 class="font-bold text-2xl mb-4">The Adventure Buddy</h3>
+<p class="text-lg text-[#1c1a17] dark:text-white leading-relaxed font-light mb-6">
+                        I love how you're always down for a spontaneous road trip, even if we have no destination in mind. Whether it's driving for hours to find the best tacos or hiking a trail in the rain, every moment with you feels like a brand new discovery. Your spirit for life makes everything more vibrant.
+                    </p>
+<div class="flex items-center gap-3">
+<div class="h-[1px] flex-1 bg-primary/30"></div>
+<span class="text-xs text-accent font-bold uppercase tracking-widest">October 14th</span>
+</div>
+</div>
+<!-- Note 4: Short -->
+<div class="masonry-item-short glass-card rounded-xl p-6 bg-accent/10 border-accent/20">
+<p class="text-lg font-medium leading-relaxed italic">"Your laugh is quite literally my favorite sound in the world."</p>
+<div class="mt-4 flex justify-end">
+<span class="material-symbols-outlined text-accent fill-1">music_note</span>
+</div>
+</div>
+<!-- Note 5: Medium -->
+<div class="masonry-item-medium glass-card rounded-xl p-6 flex flex-col justify-center text-center">
+<span class="material-symbols-outlined text-5xl text-primary mb-4">psychology</span>
+<h3 class="font-bold text-xl mb-2">How Your Mind Works</h3>
+<p class="text-base text-[#7b766f] dark:text-gray-300 leading-relaxed font-light">
+                        I'm constantly in awe of how you solve problems and see the world in such a unique, beautiful way.
+                    </p>
+</div>
+<!-- Image 2 -->
+<div class="masonry-item-image overflow-hidden rounded-xl">
+<div class="w-full h-full bg-cover bg-center" data-alt="Close up photo of two hands holding" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAGH9IDF2d4JZF0GdPGjZiuXfixjfI2xpLLN-CVvofp8VBDBuMB3iMgGJ3mOmBkGy653BY1HOFZC49MxlB44tXtpK8t3Tikc5rqN_jROIMwKS6Yls2lz0ikzNVqpx8zbYgmygpo6jnKh9-CWVSj-jH4VQdpC5PDRkIJlj_udQuVMjDE5ETJysIzV5xOjP_ylU8A4N4NJwbaA6LoaLiK26MQKccNeVx9ZUkeXQJsGtpxR7MaH__manrnXqHX4BwmrNiS8coJe4cduE8");'></div>
+</div>
+<!-- Note 6: Medium -->
+<div class="masonry-item-medium glass-card rounded-xl p-6 border-dashed border-2 border-primary/50">
+<h3 class="font-bold text-xl mb-3">Quiet Sundays</h3>
+<p class="text-base text-[#7b766f] dark:text-gray-300 leading-relaxed font-light">
+                        There is no place I feel safer than in your arms during our quiet Sunday afternoons reading on the porch.
+                    </p>
+<div class="mt-6 p-3 bg-white/50 dark:bg-black/20 rounded-lg">
+<span class="text-xs font-bold uppercase text-accent tracking-tighter">New Memory Added Today</span>
+</div>
+</div>
+<!-- Note 7: Short -->
+<div class="masonry-item-short glass-card rounded-xl p-6 flex items-center justify-center">
+<p class="text-2xl font-bold text-accent text-center tracking-tighter">You are my <span class="underline decoration-primary/40 underline-offset-4">favorite</span> person.</p>
+</div>
+</div>
+</main>
+<!-- Floating Footer Nav -->
+<footer class="fixed bottom-10 left-1/2 -translate-x-1/2 z-50">
+<div class="bg-[#1c1a17] text-white px-6 py-4 rounded-full flex items-center gap-6 shadow-2xl border border-white/10 group">
+<span class="text-sm font-medium opacity-70 group-hover:opacity-100 transition-opacity">Continue our story?</span>
+<div class="w-[1px] h-4 bg-white/20"></div>
+<button class="flex items-center gap-2 text-sm font-bold text-primary hover:text-white transition-colors">
+                    Next: Our Journey
+                    <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</footer>
+<!-- Background Decorative Elements -->
+<div class="fixed top-[-10%] right-[-5%] w-[40%] h-[40%] bg-primary/10 rounded-full blur-[120px] -z-10"></div>
+<div class="fixed bottom-[-10%] left-[-5%] w-[30%] h-[30%] bg-accent/10 rounded-full blur-[100px] -z-10"></div>
+</div>
+</body></html>

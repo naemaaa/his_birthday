@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Memory Game | Relationship Quiz</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d2c5b2",
+                        "terracotta": "#CC9988",
+                        "sand": "#E0C9A6",
+                        "background-light": "#FAF9F6",
+                        "background-dark": "#1c1a17",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-background-light dark:bg-background-dark text-[#151513] dark:text-white transition-colors duration-300;
+                font-family: 'Plus Jakarta Sans', sans-serif;
+                cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="%23CC9988"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'), auto;
+            }
+        }
+        .frosted-glass {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .dark .frosted-glass {
+            background: rgba(28, 26, 23, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .floating-heart {
+            position: absolute;
+            color: rgba(204, 153, 136, 0.15);
+            user-select: none;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="overflow-hidden">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 -z-10 overflow-hidden opacity-40">
+<span class="material-symbols-outlined floating-heart text-4xl" style="top: 15%; left: 10%;">favorite</span>
+<span class="material-symbols-outlined floating-heart text-2xl" style="top: 25%; left: 85%;">favorite</span>
+<span class="material-symbols-outlined floating-heart text-5xl" style="top: 70%; left: 15%;">favorite</span>
+<span class="material-symbols-outlined floating-heart text-3xl" style="top: 80%; left: 80%;">favorite</span>
+<span class="material-symbols-outlined floating-heart text-xl" style="top: 45%; left: 50%;">favorite</span>
+<span class="material-symbols-outlined floating-heart text-4xl" style="top: 10%; left: 40%;">favorite</span>
+<span class="material-symbols-outlined floating-heart text-2xl" style="top: 85%; left: 35%;">favorite</span>
+</div>
+<header class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-10 py-6">
+<div class="flex items-center gap-3">
+<div class="size-6 text-terracotta">
+<span class="material-symbols-outlined fill-1">favorite</span>
+</div>
+<h2 class="text-lg font-bold tracking-tight">Our Story</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10 frosted-glass px-8 py-3 rounded-full">
+<a class="text-sm font-medium hover:text-terracotta transition-colors" href="#">Gallery</a>
+<a class="text-sm font-medium hover:text-terracotta transition-colors" href="#">Timeline</a>
+<a class="text-sm font-medium text-terracotta" href="#">The Quiz</a>
+<a class="text-sm font-medium hover:text-terracotta transition-colors" href="#">Letters</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="size-10 rounded-full bg-primary/20 flex items-center justify-center hover:bg-primary/40 transition-all">
+<span class="material-symbols-outlined text-sm">settings</span>
+</button>
+<div class="size-10 rounded-full bg-cover bg-center border-2 border-primary" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATn_aq8Rp_iVb7ZUXjjjtuwoG1lqXG4paXahJxbcYZlpUDtb4plCxoMFWfI8zyblGaPgez9wO7bzURlcl-vFyw-jGMZCNuHfezijB60Vl8B3XxRBtKHRuRu__w7kHZU47LDPD2eHApKGI3_m6JCjUrtV8rkDFfQyPnPGWeNdjlqEWOci4QmQEwxVkXGnptL415sLeaDyTQXDS1iM3GGCJhEDQC_rxPmHxjZpOr_awPMwPy58GWNZkJ7__ELNdfuvWLE1GQfWqeCSw");'></div>
+</div>
+</header>
+<main class="relative z-10 w-full max-w-[900px] px-6">
+<div class="frosted-glass rounded-[2rem] p-10 md:p-16 shadow-2xl shadow-terracotta/10 flex flex-col items-center text-center">
+<div class="flex items-center gap-2 mb-6">
+<span class="h-px w-8 bg-terracotta/40"></span>
+<span class="text-xs uppercase tracking-[0.3em] font-bold text-terracotta">For the one I love</span>
+<span class="h-px w-8 bg-terracotta/40"></span>
+</div>
+<h1 class="text-5xl md:text-7xl font-serif italic mb-4 text-[#2d2a26] dark:text-white leading-tight">
+                    The Memory Game
+                </h1>
+<p class="text-lg md:text-xl text-[#7b766f] font-light max-w-md mx-auto mb-10">
+                    How well do you remember our journey? 
+                    <span class="block mt-1 italic opacity-80">A small trip down memory lane.</span>
+</p>
+<div class="relative group mb-12">
+<div class="absolute -inset-4 bg-terracotta/10 rounded-full blur-2xl group-hover:bg-terracotta/20 transition-all duration-700"></div>
+<div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full border-8 border-white dark:border-white/10 shadow-2xl overflow-hidden transform group-hover:scale-[1.02] transition-transform duration-500">
+<div class="w-full h-full bg-cover bg-center" data-alt="Charming photo of the couple together" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATn_aq8Rp_iVb7ZUXjjjtuwoG1lqXG4paXahJxbcYZlpUDtb4plCxoMFWfI8zyblGaPgez9wO7bzURlcl-vFyw-jGMZCNuHfezijB60Vl8B3XxRBtKHRuRu__w7kHZU47LDPD2eHApKGI3_m6JCjUrtV8rkDFfQyPnPGWeNdjlqEWOci4QmQEwxVkXGnptL415sLeaDyTQXDS1iM3GGCJhEDQC_rxPmHxjZpOr_awPMwPy58GWNZkJ7__ELNdfuvWLE1GQfWqeCSw");'></div>
+<div class="absolute inset-0 bg-terracotta/5 mix-blend-multiply"></div>
+</div>
+<div class="absolute -bottom-4 -right-2 bg-white dark:bg-zinc-800 p-3 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-terracotta fill-1 text-2xl">auto_awesome</span>
+</div>
+</div>
+<button class="group relative inline-flex items-center gap-3 bg-terracotta text-white px-12 py-5 rounded-full text-lg font-bold shadow-xl shadow-terracotta/20 hover:bg-terracotta/90 transition-all transform hover:-translate-y-1 active:scale-95">
+                    Start the Quiz
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<p class="mt-8 text-xs text-[#7b766f] tracking-widest uppercase font-semibold">
+                    5 Questions • 1 Final Surprise
+                </p>
+</div>
+</main>
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50">
+<div class="frosted-glass px-6 py-3 rounded-full flex items-center gap-8 shadow-xl">
+<button class="p-2 text-terracotta hover:bg-terracotta/10 rounded-full transition-all">
+<span class="material-symbols-outlined">home</span>
+</button>
+<div class="w-[1px] h-4 bg-primary/30"></div>
+<button class="p-2 text-[#7b766f] hover:text-terracotta hover:bg-terracotta/10 rounded-full transition-all">
+<span class="material-symbols-outlined">music_note</span>
+</button>
+<button class="p-2 text-[#7b766f] hover:text-terracotta hover:bg-terracotta/10 rounded-full transition-all">
+<span class="material-symbols-outlined">photo_library</span>
+</button>
+<button class="p-2 text-[#7b766f] hover:text-terracotta hover:bg-terracotta/10 rounded-full transition-all">
+<span class="material-symbols-outlined">celebration</span>
+</button>
+</div>
+</div>
+<div class="fixed -top-48 -left-48 size-[600px] bg-primary/10 rounded-full blur-[140px] -z-10"></div>
+<div class="fixed bottom-0 -right-48 size-[600px] bg-terracotta/10 rounded-full blur-[140px] -z-10"></div>
+</div>
+
+</body></html>

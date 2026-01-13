@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Happy Birthday | A Journey of Us</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d2c5b2",
+                        "accent": "#CC9988",
+                        "background-light": "#FAF9F6",
+                        "background-dark": "#1c1a17",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .glass {
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .dark .glass {
+            background: rgba(28, 26, 23, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .grain-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 50;
+            opacity: 0.04;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAyc5YXpZDsWSXTdDEuZoPGs3xsElbPfyX3foFFt4aZ89N0Mwr5uWDe6W_6LqImFzOFSZU2xbSoimk_B4TT8o6p5jRy_xB_rhnN3rxPQNP2ZFH6VTq-WE8QFprp6qSoGzhhEw4ArLHAQ8cPt0DOL_cX7m897OjPaJOuXy17G93-TPuxWwijucYAoh_dulsqM7yhFL-vVY64dQxnHKAXR3J2d2BM6l4TR6QwiM3i4bI8rkZQpGsxZTFJ9o00bvvLCQI5qvyfPF9IJBA);
+        }
+        .player-shadow {
+            box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+        }
+        .progress-thumb {
+            @apply absolute top-1/2 -translate-y-1/2 w-3 h-3 bg-accent rounded-full border-2 border-white shadow-sm;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#151513] dark:text-white transition-colors duration-300">
+<div class="grain-overlay"></div>
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<header class="fixed top-0 left-0 right-0 z-40 px-6 py-4 lg:px-20">
+<nav class="mx-auto max-w-7xl glass rounded-full px-8 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="text-accent">
+<span class="material-symbols-outlined text-3xl font-light">favorite</span>
+</div>
+<span class="text-lg font-bold tracking-tight">HBD, Alex</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-accent transition-colors" href="#">Our Story</a>
+<a class="text-sm font-medium hover:text-accent transition-colors" href="#">Gallery</a>
+<a class="text-sm font-medium hover:text-accent transition-colors" href="#">Message Board</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="size-10 rounded-full glass flex items-center justify-center hover:bg-white/50 transition-all">
+<span class="material-symbols-outlined text-xl">dark_mode</span>
+</button>
+<div class="size-10 rounded-full bg-cover bg-center border-2 border-white/50" data-alt="Profile picture of the boyfriend" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxGKyajFMI9uHwEWiAVlUfDBBCbPFM03F76TXLtcYTgZDj4pLwoTtD-POmKA8LJAkIcgN0J4L-24bDpd2GMkdFcqldNKFO8tV-iN0BtlKKg8rGDTijvZBwMDbIrV0jJxoCSQNug2neKxMj53kOc410GnEbzMnMhufCh7UJhYaMKzfbSNFP7eo3JHOJ47gzO7x5zAiYU9DFZOAOh-eg6h6m55Ac2rvnaC8zA73trcyg7dfAnylkehNgSNjAt9ktgC-E5MhmZ8bN8hg");'></div>
+</div>
+</nav>
+</header>
+<main class="flex-1 flex flex-col items-center justify-center pt-32 pb-20 px-6 max-w-7xl mx-auto w-full">
+<div class="grid lg:grid-cols-2 gap-16 items-center w-full">
+<div class="space-y-10 text-center lg:text-left order-2 lg:order-1">
+<div class="space-y-6">
+<span class="text-accent font-semibold tracking-[0.2em] uppercase text-xs">Happy Birthday, Alex</span>
+<h1 class="text-6xl md:text-7xl xl:text-8xl font-extrabold tracking-tighter leading-tight">
+                            The Rhythm <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-accent via-primary to-accent">of Us.</span>
+</h1>
+<p class="text-lg md:text-xl text-stone-500 dark:text-stone-400 font-light max-w-xl lg:mx-0 mx-auto">
+                            A curated tribute to the person who fills my life with music, warmth, and endless joy.
+                        </p>
+</div>
+<div class="grid grid-cols-4 gap-3 max-w-md mx-auto lg:mx-0">
+<div class="glass p-4 rounded-xl flex flex-col items-center">
+<span class="text-2xl font-black text-stone-800 dark:text-stone-100">01</span>
+<span class="text-[8px] uppercase tracking-widest font-bold text-stone-400">Year</span>
+</div>
+<div class="glass p-4 rounded-xl flex flex-col items-center">
+<span class="text-2xl font-black text-stone-800 dark:text-stone-100">04</span>
+<span class="text-[8px] uppercase tracking-widest font-bold text-stone-400">Mo</span>
+</div>
+<div class="glass p-4 rounded-xl flex flex-col items-center">
+<span class="text-2xl font-black text-stone-800 dark:text-stone-100">12</span>
+<span class="text-[8px] uppercase tracking-widest font-bold text-stone-400">Day</span>
+</div>
+<div class="glass p-4 rounded-xl flex flex-col items-center">
+<span class="text-2xl font-black text-stone-800 dark:text-stone-100">48</span>
+<span class="text-[8px] uppercase tracking-widest font-bold text-stone-400">Sec</span>
+</div>
+</div>
+<div class="flex flex-col lg:flex-row items-center gap-6">
+<button class="bg-accent text-white px-10 py-5 rounded-full text-lg font-bold tracking-wide flex items-center gap-3 hover:shadow-xl hover:shadow-accent/20 transition-all hover:-translate-y-1">
+                            Start the Journey
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="order-1 lg:order-2 flex justify-center">
+<div class="glass p-8 rounded-[2.5rem] w-full max-w-[420px] player-shadow relative overflow-hidden">
+<div class="absolute -top-24 -right-24 size-48 bg-accent/20 blur-3xl rounded-full"></div>
+<div class="relative z-10 space-y-8">
+<div class="aspect-square w-full rounded-2xl overflow-hidden shadow-2xl relative group">
+<img alt="Album Art" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKBR9BZWOP07WXnxYVJN86LjJX2Zgc6mKX8z46CEIxRp0h5nT6PGAQmAiF18FVP9kanZV-0fEHwo8XabZqJO5-zU2032lk4dsVBnbIKOFdfscjOXFF4B8lJfm3qp6u_WCdnHdbeIT6u-PW54ZsfZmFTb0_bbogZ174KuME7V0n4SA4wA7f3T-glATJKD9oWHMxRBC13z14sUz93FnFT4SBKPJ4Y5Kx1e9kZzfG_DMcHoEE7brRKIBsAokMWLI7EPi9Fbc25xZWCz4"/>
+<div class="absolute inset-0 bg-black/5 flex items-center justify-center">
+<div class="size-16 glass rounded-full flex items-center justify-center border-white/40">
+<span class="material-symbols-outlined text-4xl text-white fill-current">play_arrow</span>
+</div>
+</div>
+</div>
+<div class="text-center space-y-2">
+<h3 class="text-2xl font-extrabold tracking-tight">Our Song</h3>
+<p class="text-stone-500 dark:text-stone-400 font-medium tracking-wide text-sm uppercase">The Romantic Artist</p>
+</div>
+<div class="space-y-3">
+<div class="relative h-1.5 w-full bg-stone-200 dark:bg-stone-800 rounded-full overflow-hidden">
+<div class="absolute top-0 left-0 h-full w-[45%] bg-accent rounded-full"></div>
+</div>
+<div class="flex justify-between text-[11px] font-bold text-stone-400 tracking-tighter">
+<span>1:42</span>
+<span>3:45</span>
+</div>
+</div>
+<div class="flex items-center justify-between px-4 pb-2">
+<button class="text-stone-400 hover:text-accent transition-colors">
+<span class="material-symbols-outlined text-2xl">shuffle</span>
+</button>
+<div class="flex items-center gap-8">
+<button class="text-stone-800 dark:text-white hover:text-accent transition-colors">
+<span class="material-symbols-outlined text-3xl">skip_previous</span>
+</button>
+<button class="size-16 rounded-full bg-accent text-white flex items-center justify-center shadow-lg shadow-accent/40 hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-4xl fill-current">pause</span>
+</button>
+<button class="text-stone-800 dark:text-white hover:text-accent transition-colors">
+<span class="material-symbols-outlined text-3xl">skip_next</span>
+</button>
+</div>
+<button class="text-stone-400 hover:text-accent transition-colors">
+<span class="material-symbols-outlined text-2xl">repeat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-8 right-8 z-40">
+<button class="size-14 rounded-full bg-stone-900 dark:bg-stone-100 text-white dark:text-stone-900 shadow-2xl flex items-center justify-center hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+<div class="fixed top-1/4 -left-20 size-96 bg-accent/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="fixed bottom-1/4 -right-20 size-96 bg-primary/20 rounded-full blur-[120px] pointer-events-none"></div>
+</div>
+
+</body></html>

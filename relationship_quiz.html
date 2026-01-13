@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Relationship Quiz | Birthday Tribute</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Noto+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d2c5b2",
+                        "terracotta": "#CC9988",
+                        "sand": "#E0C9A6",
+                        "background-light": "#FAF9F6",
+                        "background-dark": "#1c1a17",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="%23CC9988"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'), auto;
+        }
+        .frosted-glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .dark .frosted-glass {
+            background: rgba(28, 26, 23, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#151513] dark:text-white transition-colors duration-300">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation Header -->
+<header class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-10 py-6">
+<div class="flex items-center gap-3">
+<div class="size-6 text-terracotta">
+<span class="material-symbols-outlined fill-1">favorite</span>
+</div>
+<h2 class="text-lg font-bold tracking-tight">Our Story</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10 frosted-glass px-8 py-3 rounded-full">
+<a class="text-sm font-medium hover:text-terracotta transition-colors" href="#">Gallery</a>
+<a class="text-sm font-medium hover:text-terracotta transition-colors" href="#">Timeline</a>
+<a class="text-sm font-medium text-terracotta" href="#">The Quiz</a>
+<a class="text-sm font-medium hover:text-terracotta transition-colors" href="#">Letters</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="size-10 rounded-full bg-primary/20 flex items-center justify-center hover:bg-primary/40 transition-all">
+<span class="material-symbols-outlined text-sm">settings</span>
+</button>
+<div class="size-10 rounded-full bg-cover bg-center border-2 border-primary" data-alt="Small circular portrait of a smiling couple" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATn_aq8Rp_iVb7ZUXjjjtuwoG1lqXG4paXahJxbcYZlpUDtb4plCxoMFWfI8zyblGaPgez9wO7bzURlcl-vFyw-jGMZCNuHfezijB60Vl8B3XxRBtKHRuRu__w7kHZU47LDPD2eHApKGI3_m6JCjUrtV8rkDFfQyPnPGWeNdjlqEWOci4QmQEwxVkXGnptL415sLeaDyTQXDS1iM3GGCJhEDQC_rxPmHxjZpOr_awPMwPy58GWNZkJ7__ELNdfuvWLE1GQfWqeCSw");'>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex items-center justify-center px-4 pt-24 pb-12">
+<div class="w-full max-w-[800px] flex flex-col gap-8">
+<!-- Progress Indicator -->
+<div class="flex flex-col gap-4 px-2">
+<div class="flex justify-between items-end">
+<div>
+<span class="text-xs uppercase tracking-[0.2em] font-bold text-terracotta">The Journey Quiz</span>
+<h3 class="text-2xl font-display font-extrabold mt-1">Testing Your Memory...</h3>
+</div>
+<p class="text-sm font-medium tabular-nums">Question 03 <span class="text-primary mx-1">/</span> 05</p>
+</div>
+<div class="h-1.5 w-full rounded-full bg-primary/20 overflow-hidden">
+<div class="h-full bg-terracotta rounded-full transition-all duration-700 ease-in-out" style="width: 60%;"></div>
+</div>
+</div>
+<!-- Main Quiz Card -->
+<div class="frosted-glass rounded-xl p-8 md:p-12 shadow-2xl shadow-primary/10 flex flex-col md:flex-row gap-10 items-center">
+<!-- Decorative/Context Image -->
+<div class="w-full md:w-1/2 aspect-[4/5] rounded-lg bg-cover bg-center shadow-inner overflow-hidden relative group" data-alt="Soft focused photo of a cafe corner with two coffee cups" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCNI0gXaeabd8mPH413G1vjNalYz5DiOcjffUUqUSPBjDnYfJr6ZrDZwBn4yyjTA_53Eau4okXeD5P3jaM_xN6t-HBLGRLsGa8RoYEGrmW0T676EHCbtnV67BKGZL3s186adTJPsNf00qCzqQWg3DE29t5h7N_R7COtV2ZZ3Bb8B-1hwWxamdmtxVaPPCPxXaVLIHjkghai9b32WpibIIwHljRnzVQKnWV172mMpJdAHeVCkeM7oErezTZaTDKUtQOE7a7JX3nowEk");'>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+<div class="absolute bottom-4 left-4 frosted-glass px-3 py-1.5 rounded-full text-[10px] font-bold tracking-widest uppercase text-[#151513]">Hint: October 2021</div>
+</div>
+<!-- Question & Answers -->
+<div class="w-full md:w-1/2 flex flex-col gap-8">
+<div>
+<p class="text-terracotta text-sm font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-xs">auto_awesome</span>
+                                Memory Lane
+                            </p>
+<h1 class="text-3xl md:text-4xl font-display font-extrabold leading-tight">Where was our very first date?</h1>
+</div>
+<div class="flex flex-col gap-3">
+<label class="group flex items-center justify-between px-6 h-14 rounded-xl border border-primary/30 bg-white/50 dark:bg-white/5 cursor-pointer hover:border-terracotta hover:bg-terracotta/5 transition-all duration-300">
+<span class="text-sm font-semibold tracking-wide">The cozy corner cafe</span>
+<input class="w-4 h-4 text-terracotta focus:ring-terracotta border-primary/50" name="quiz_opt" type="radio"/>
+</label>
+<label class="group flex items-center justify-between px-6 h-14 rounded-xl border-2 border-terracotta bg-terracotta/10 cursor-pointer transition-all duration-300">
+<span class="text-sm font-semibold tracking-wide text-terracotta">The botanical gardens</span>
+<div class="size-5 rounded-full bg-terracotta flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-xs font-bold">check</span>
+</div>
+<input checked="" class="hidden" name="quiz_opt" type="radio"/>
+</label>
+<label class="group flex items-center justify-between px-6 h-14 rounded-xl border border-primary/30 bg-white/50 dark:bg-white/5 cursor-pointer hover:border-terracotta hover:bg-terracotta/5 transition-all duration-300">
+<span class="text-sm font-semibold tracking-wide">Starlight Cinema</span>
+<input class="w-4 h-4 text-terracotta focus:ring-terracotta border-primary/50" name="quiz_opt" type="radio"/>
+</label>
+<label class="group flex items-center justify-between px-6 h-14 rounded-xl border border-primary/30 bg-white/50 dark:bg-white/5 cursor-pointer hover:border-terracotta hover:bg-terracotta/5 transition-all duration-300">
+<span class="text-sm font-semibold tracking-wide">That Italian place on 5th</span>
+<input class="w-4 h-4 text-terracotta focus:ring-terracotta border-primary/50" name="quiz_opt" type="radio"/>
+</label>
+</div>
+<div class="flex items-center justify-between mt-4">
+<button class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#7b766f] hover:text-terracotta transition-colors">
+<span class="material-symbols-outlined text-sm">lightbulb</span>
+                                Need a hint?
+                            </button>
+<button class="h-12 px-8 bg-terracotta hover:bg-terracotta/90 text-white rounded-xl font-bold flex items-center gap-2 shadow-lg shadow-terracotta/20 transition-all transform hover:-translate-y-1 active:scale-95">
+                                Next Question
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer Minimal Context -->
+<div class="flex justify-center mt-4">
+<p class="text-sm text-[#7b766f] font-medium italic">"Every detail of us is my favorite story."</p>
+</div>
+</div>
+</main>
+<!-- Floating Minimal Dock -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50">
+<div class="frosted-glass px-6 py-3 rounded-full flex items-center gap-8 shadow-xl">
+<button class="p-2 text-terracotta hover:bg-terracotta/10 rounded-full transition-all">
+<span class="material-symbols-outlined">home</span>
+</button>
+<div class="w-[1px] h-4 bg-primary/30"></div>
+<button class="p-2 text-[#7b766f] hover:text-terracotta hover:bg-terracotta/10 rounded-full transition-all">
+<span class="material-symbols-outlined">music_note</span>
+</button>
+<button class="p-2 text-[#7b766f] hover:text-terracotta hover:bg-terracotta/10 rounded-full transition-all">
+<span class="material-symbols-outlined">photo_library</span>
+</button>
+<button class="p-2 text-[#7b766f] hover:text-terracotta hover:bg-terracotta/10 rounded-full transition-all">
+<span class="material-symbols-outlined">celebration</span>
+</button>
+</div>
+</div>
+<!-- Decorative Background Elements -->
+<div class="fixed -top-24 -left-24 size-96 bg-primary/10 rounded-full blur-[100px] -z-10"></div>
+<div class="fixed bottom-0 -right-24 size-[500px] bg-terracotta/5 rounded-full blur-[120px] -z-10"></div>
+</div>
+</body></html>

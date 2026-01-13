@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Polaroid Memory Gallery</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Homemade+Apple&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d87b64",
+                        "background-light": "#f0e8db",
+                        "background-dark": "#1f1513",
+                        "polaroid-white": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "handwritten": ["Homemade Apple", "cursive"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                    },
+                },
+            },
+        }
+    </script>
+<style>.grain-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 50;
+    opacity: 0.04;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAI10aG1FcdsS2Jao9ZpUPWiX_02I572JBiDVtJ7sRIw6tnrjF4DUYMxKHCKqy7MGzom1PRjJx-eG9vH7Xr1lVAIDYp33imwFt6PmM-8x-8aY9v9mi41OoTEg1b4azyg3CfiDdy7SaC7mC27lBJA1dZV9wrZBhZpPalTWuDiJMbDibayFbtq0H6cL2JG1TbN1aUyIWPgs5kfcoSKmq6n_zlu_LCVVRQa9jpMSwU8Oxl2fBrXxStyo0R-0RmxcDDqjRW4seqKw7Dd64)
+    }
+.polaroid-stack {
+    position: relative;
+    min-height: 85vh;
+    width: 100%;
+    padding: 4rem
+    }
+.polaroid-card {
+    position: absolute;
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease, z-index 0s;
+    background: white;
+    padding: 12px 12px 40px 12px;
+    cursor: pointer
+    }
+.polaroid-card:hover {
+    transform: rotate(0deg) scale(1.1) !important;
+    z-index: 40 !important
+    }
+.polaroid-image {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    background-color: #eee
+    }
+.caption {
+    font-family: "Homemade Apple", cursive;
+    font-size: 14px;
+    color: #333;
+    text-align: center;
+    margin-top: 12px;
+    width: 100%
+    }
+.floating-dock {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translatex(-50%);
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    z-index: 100
+    }
+.dark .floating-dock {
+    background: rgba(31, 21, 19, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1)
+    }</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display overflow-x-hidden">
+<div class="grain-overlay"></div>
+<div class="layout-container flex h-full min-h-screen flex-col">
+<!-- Header -->
+<header class="flex items-center justify-between px-10 py-6 z-20">
+<div class="flex items-center gap-4 text-[#171312] dark:text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined text-3xl">photo_library</span>
+</div>
+<h1 class="text-xl font-bold leading-tight tracking-tight">Polaroid Memory Gallery</h1>
+</div>
+<div class="text-primary/70 dark:text-primary/50 text-sm font-medium italic">
+                Happy Birthday, Alex. To many more adventures.
+            </div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col items-center justify-center relative">
+<div class="max-w-4xl text-center px-4 mb-8">
+<h2 class="text-[#171312] dark:text-white tracking-tight text-4xl font-bold leading-tight pb-2">Our Beautiful Journey</h2>
+<p class="text-[#836d67] dark:text-gray-400 text-base font-normal">A collection of my favorite moments with you, scattered across time.</p>
+</div>
+<!-- Scatter Gallery -->
+<div class="polaroid-stack container mx-auto relative overflow-visible h-[800px]">
+<!-- Polaroid 1 -->
+<div class="polaroid-card rounded-sm" style="top: 10%; left: 15%; transform: rotate(-5deg); z-index: 10;">
+<div class="polaroid-image bg-cover bg-center" data-alt="Couple sitting on a beach at sunset" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDv9UFV8cqRuFssSButGlue02Z1C3oOR4101wFUiR0gs-84IM3bcHHljgT_VujUH1By2jQwi1Ss2-WTQINZzy40vSi5Zuq501x7X1ORUSIUL9oWFCMdv8BCmyLDTK6VCMPQQWmzUvLAqFqu8i8BABUhCtjzyI3O1ADxYhuVnobaNqDYWvBTNeve1Wa-PUgWOCUudYmbDu6qVFZOLK_jKYjOh1k3ZJnZS4IABZ8Uqc-hxXAgjmOTzaXsYRPA-JkI8gqH21nhyxdocrI');"></div>
+<p class="caption">The first beach trip</p>
+<div class="absolute -top-4 -right-2 transform rotate-12 opacity-80">
+<span class="material-symbols-outlined text-primary text-xl">favorite</span>
+</div>
+</div>
+<!-- Polaroid 2 -->
+<div class="polaroid-card rounded-sm" style="top: 45%; left: 8%; transform: rotate(8deg); z-index: 12;">
+<div class="polaroid-image bg-cover bg-center" data-alt="Two coffee mugs on a rustic table" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA0ZNrbk54um7tqJkL7fpA6kJQI3ZVWGCK3UZzOh7gsA1Ebj5QTgv_9KzmYbMGA0DjhzPxYMFaWZMG9jsgPYd5zutl1phXCaZHhYjkCntywSNjgG3RgZmtogRad2ksZ6E969toj_Cc05Ia8VqMq64qTWiHsvrWmIdpP_OIFyzJXsZUKAawB4X11lCDPWMKqqaKldpVTx0fmIfGniRyLJBMbu1QonomxVjtfh7j5nfF9nokbrh6Nq6enjmoGnKJL2YnFPrg5t_x-MIE');"></div>
+<p class="caption">Sunday mornings...</p>
+</div>
+<!-- Polaroid 3 -->
+<div class="polaroid-card rounded-sm" style="top: 5%; left: 42%; transform: rotate(3deg); z-index: 11;">
+<div class="polaroid-image bg-cover bg-center" data-alt="Hand holding a ticket near a train station" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDHuIjihH4Vh50s9FZh38x1eROzBrD-VrqBeFe_FEsXFwv8sBfwZs342lLYdpDATLbThiCUGap7feDcdylDwf6xT8PTMPmqdwYRsBj3C1q3gIYTutfV68yrQUfKiW8xQBWacjngaxHey9FYoc3137UwAJoDeCqDtfKpe1r6Ifcir09YO2ldg14XHZg1B1pQYBsWwsA1EvVbL3dk1dWKcYnQHefciTm9xeX2lRNmV3_6vvtnGKf4MRB49WmlwgG6GEF5bVCb5Q-YhsU');"></div>
+<p class="caption">Tickets to anywhere</p>
+</div>
+<!-- Polaroid 4 -->
+<div class="polaroid-card rounded-sm" style="top: 35%; left: 38%; transform: rotate(-10deg); z-index: 15;">
+<div class="polaroid-image bg-cover bg-center" data-alt="Warm interior of a cozy bookstore" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBMDACoIPAfqnKT9ukpXYb4W3B3_TIR_Rbi54xLtTJ3PXFO7NYpD5B1zDec38Ea7utoo5GkJKATqcyj0f71spiX7mr7qmfqtRg9IqELhjcV5o8FOPtpYOpcpaurmCuLwiEH1Dg_4KD9zwoW0Yw5M1oazl4wRFbqLvkNCnf_KiGJCPtFgg711AuH_M8IdL2ut3Sh1u-wrOuAFZ5xLHRAh2OcUP_Y3FosQEZcDHxDLncjeuOrdVgyS0s8dsA2WWgq1a_8gCuFLONtsjc');"></div>
+<p class="caption">That rainy bookstore day</p>
+</div>
+<!-- Polaroid 5 -->
+<div class="polaroid-card rounded-sm" style="top: 15%; left: 70%; transform: rotate(6deg); z-index: 13;">
+<div class="polaroid-image bg-cover bg-center" data-alt="Two people walking in a snowy park" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAOjBfpLV3K08BBN06lC0ZZJVq9-k6BTNKulSoBvbB1sX3PNmPoQC2aN5eX1cKk_ITBnYY1T9RyPplTGMBAI-C2k-rhWFWVru1Z90d2geIN6BkI9fWKNvrWJygsz1a4VCaoOwWRUoqxPljRuAxKyy-FC8LUoXi55ZFAok21FVAhDbaZBepmW-KkDhEe9Cir3ogtpA_r9nY8-NOeF6kGb5awpVoXExVViwZvpPqeCZxQ6p2P8xsZP0RntDtwUgkm_Jf5djj9exjjOuo');"></div>
+<p class="caption">First Snow together</p>
+</div>
+<!-- Polaroid 6 -->
+<div class="polaroid-card rounded-sm" style="top: 55%; left: 65%; transform: rotate(-4deg); z-index: 16;">
+<div class="polaroid-image bg-cover bg-center" data-alt="Close up of two hands joined together" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDFhiCDcvbxorMJPFuKBpA7GjPuZL4npNPYOP2uyPJT4WrQl_CLGTKB-x-rONIT1iCcBQR1_mvqis-IKNkyZAnJVQtOcjmHkvNFqV9uhd3t4HF1-LUbAeqDHWErsBqFbRyo9SLOPCZkx_XAnxuodaLg_sWtDFeamkaOX2ZhLryNmmIf3qIpepFySlWaUIGIbxY0YB4vldt8_DvijAG--qS7QG57zFVDSnn2yLB3rtyATxKRo5BxdXWEBld_TFaJVEz2toJV9KLi4H4');"></div>
+<p class="caption">Forever to go</p>
+</div>
+<!-- Polaroid 7 -->
+<div class="polaroid-card rounded-sm" style="top: 60%; left: 35%; transform: rotate(12deg); z-index: 14;">
+<div class="polaroid-image bg-cover bg-center" data-alt="City lights blurred in the background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqW3TZP3brh37jI_iW0JLyxyLaM_0AMEaZwWVNxh49vy3DP3kUon8nsqENeQlRy6svPen1gLZv5xf3mWUjVA971nh1oLTkLyR5_krmIw-dIZkRI9LujhMgt5-GIn0o91fCX9g_2mp4Fx4EbadkDMVz_6GHYjptVO5K8ISsfLI-elIj2bok1OKXgb38ZzvFUDz1BNlx2l_ivX_OsncJxP7wN7uex1VFEkOonkY48Zjx-Y1DtBRl8BbQi-XCXatGV1LZUp1p6_mmhZY');"></div>
+<p class="caption">Bright lights, big city</p>
+<div class="absolute -bottom-2 -left-4 bg-[#B3D4D4] px-2 py-0.5 rounded text-[10px] font-bold text-white uppercase tracking-widest shadow-sm">
+                        Paris 2023
+                    </div>
+</div>
+<!-- Polaroid 8 -->
+<div class="polaroid-card rounded-sm" style="top: 25%; left: 55%; transform: rotate(-2deg); z-index: 18;">
+<div class="polaroid-image bg-cover bg-center" data-alt="Delicious cake with a single candle" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCokGshPGYYPOp9WqQrGev5bdiUvh2QjEnZ6F5l132InqbTTNtwhysL1BLRYDgbTDIoLaWw2b31ojJ_IYYG7JUGwzKtYjZY6oQ1DhLt7TEJgZA7PZTDB-CFf4w6iGqpu5rSZEJS_R6pncPA65g636EIObop5v52Kc4iItq-2lqCtYKY2XQhTAk_pV8EzG-fFKGsUfCZtM1BKA6Do5V3Vwc1I2Pe0XAlnjJGBA_zg2C1WrxZBAs5NuD3KCcS-A4Y-za7w83ZiuEtYSM');"></div>
+<p class="caption">Celebrating you!</p>
+</div>
+</div>
+</main>
+<!-- Floating Dock -->
+<nav class="floating-dock px-6 py-3 rounded-full flex items-center gap-8 shadow-xl border border-white/20">
+<button class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300 group-hover:text-primary transition-colors">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter text-gray-400 dark:text-gray-500">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-primary">auto_awesome_motion</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter text-primary">Gallery</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300 group-hover:text-primary transition-colors">favorite</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter text-gray-400 dark:text-gray-500">Story</span>
+</button>
+<div class="h-8 w-[1px] bg-gray-200 dark:bg-gray-700 mx-2"></div>
+<button class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300 group-hover:text-primary transition-colors">music_note</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter text-gray-400 dark:text-gray-500">Music</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300 group-hover:text-primary transition-colors">mail</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter text-gray-400 dark:text-gray-500">Letter</span>
+</button>
+</nav>
+<!-- Decorative Taped Element -->
+<div class="fixed top-1/2 -left-10 transform -rotate-90 opacity-20 pointer-events-none select-none">
+<div class="bg-primary/40 h-10 w-40 rounded shadow-inner"></div>
+</div>
+<div class="fixed top-20 -right-8 transform rotate-45 opacity-20 pointer-events-none select-none">
+<div class="bg-primary/40 h-8 w-32 rounded shadow-inner"></div>
+</div>
+</div>
+</body></html>
